@@ -1,0 +1,3 @@
+# Helper scripts (docs/report generation). pcbnew scripts use KiCad's bundled Python instead.
+# No third-party packages required yet.
+pymupdf>=1.24  # schematic PDF crops for visual review (scripts/render_crops.py)

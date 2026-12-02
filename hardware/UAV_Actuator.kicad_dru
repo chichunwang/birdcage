@@ -1,0 +1,36 @@
+(version 1)
+
+# Custom design rules for UAV_Actuator (Rev 0.2). See docs/pcb_layout.md §3 and docs/layout_review.md.
+# Minimum widths are the *electrically required* widths (IPC-2221, 1 oz external, dT 10 C):
+#   0.5 mm = 1.45 A (VBAT path <= 1.2 A in the DC-motor variant), 0.4 mm = 1.2 A (motor <= 0.8 A ITRIP),
+#   0.3 mm = 1.0 A (5 V / 3.3 V rails <= 0.6 A). Wider copper / pours are used wherever space allows;
+#   the servo variant (V_ACT 2.5 A) needs the V_ACT trunk >= 1.2 mm (checked in the layout review).
+# The HighCurrent floor is 0.3 mm because low-current branches of those nets (bootstrap return on SW,
+# VOUT sense lines) are intentionally thin; current-carrying paths are checked >= 0.5 mm by
+# scripts/review_pcb.py instead of by this rule.
+
+(rule "HighCurrent minimum width"
+	(condition "A.NetClass == 'HighCurrent' && A.Type == 'track'")
+	(constraint track_width (min 0.3mm)))
+
+(rule "Motor output minimum width"
+	(condition "A.NetClass == 'Motor' && A.Type == 'track'")
+	(constraint track_width (min 0.4mm)))
+
+(rule "Power rail minimum width"
+	(condition "A.NetClass == 'Power' && A.Type == 'track'")
+	(constraint track_width (min 0.25mm)))
+
+# IPC-2221B table 6-1, B2 (external, uncoated, 16-30 V): 0.1 mm. 0.25 mm = 2.5x margin.
+(rule "Battery-voltage track clearance to other nets"
+	(condition "A.NetClass == 'HighCurrent' && A.Type == 'track' && B.NetClass != 'HighCurrent'")
+	(constraint clearance (min 0.25mm)))
+
+# CSD18543Q3A (VSON-8 NexFET) gate-to-source pad gap is 0.14 mm by package design.
+(rule "Q1 NexFET internal pad gap"
+	(condition "A.memberOfFootprint('Q1') && B.memberOfFootprint('Q1')")
+	(constraint clearance (min 0.12mm)))
+
+(rule "Switch nodes: no vias"
+	(condition "A.Type == 'via' && (A.NetName == '/SW1' || A.NetName == '/SW2')")
+	(constraint disallow via))

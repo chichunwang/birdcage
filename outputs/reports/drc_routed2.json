@@ -1,0 +1,3104 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-02T16:05:47",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [],
+    "source": "UAV_Actuator.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "區域「GND_BOT」[GND] 在 B.Cu 上，優先權 0",
+                    "pos": {
+                        "x": 60.3,
+                        "y": 50.3
+                    },
+                    "uuid": "ff88ccb0-be51-49c8-b161-e1e459c1bf8a"
+                },
+                {
+                    "description": "區域「GND_TOP」[GND] 在 F.Cu 上，優先權 0",
+                    "pos": {
+                        "x": 60.3,
+                        "y": 50.3
+                    },
+                    "uuid": "24d5ac55-f2c9-4126-8632-f3960673dc64"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "區域「GND_TOP」[GND] 在 F.Cu 上，優先權 0",
+                    "pos": {
+                        "x": 60.3,
+                        "y": 50.3
+                    },
+                    "uuid": "24d5ac55-f2c9-4126-8632-f3960673dc64"
+                },
+                {
+                    "description": "區域「GND_TOP」[GND] 在 F.Cu 上，優先權 0",
+                    "pos": {
+                        "x": 60.3,
+                        "y": 50.3
+                    },
+                    "uuid": "24d5ac55-f2c9-4126-8632-f3960673dc64"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "走線 [VBAT_PROT] (F.Cu), 長度: 1.6000 mm",
+                    "pos": {
+                        "x": 104.675,
+                        "y": 79.95
+                    },
+                    "uuid": "c5f1e3aa-6ca1-4f6b-b228-e1c4e862758c"
+                },
+                {
+                    "description": "走線 [VBAT_PROT] (B.Cu), 長度: 4.8117 mm",
+                    "pos": {
+                        "x": 111.6625,
+                        "y": 76.9824
+                    },
+                    "uuid": "a4d94b29-08f4-48e5-85e8-a84489f947d5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 上 [/MOT_EN] 的焊盤 U10 F.Cu",
+                    "pos": {
+                        "x": 76.8625,
+                        "y": 104.275
+                    },
+                    "uuid": "af011717-262a-4491-b859-76b3a50041d8"
+                },
+                {
+                    "description": "走線 [/MOT_EN] (F.Cu), 長度: 1.1804 mm",
+                    "pos": {
+                        "x": 80.4097,
+                        "y": 96.1653
+                    },
+                    "uuid": "a6fcfa8b-2ad6-4b5d-aa97-a0bcb8572aea"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "走線 [/MOT_EN] (F.Cu), 長度: 6.1713 mm",
+                    "pos": {
+                        "x": 86.581,
+                        "y": 96.1653
+                    },
+                    "uuid": "28ed7d38-3099-4afd-8833-49c907082d68"
+                },
+                {
+                    "description": "1 上 [/MOT_EN] 的焊盤 TP22 B.Cu",
+                    "pos": {
+                        "x": 80.0,
+                        "y": 86.0
+                    },
+                    "uuid": "e4bc0665-c104-4be8-81bb-789962efc102"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 上 [/MOT_PH] 的焊盤 U10 F.Cu",
+                    "pos": {
+                        "x": 76.8625,
+                        "y": 103.625
+                    },
+                    "uuid": "363d7ecb-5156-4c7b-896b-930424a6c84d"
+                },
+                {
+                    "description": "1 上 [/MOT_PH] 的焊盤 R34 F.Cu",
+                    "pos": {
+                        "x": 82.875,
+                        "y": 97.0
+                    },
+                    "uuid": "9eb4d0b3-6df5-4fc2-9c9d-77b69c0a05d4"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 上 [/MOT_PH] 的焊盤 R34 F.Cu",
+                    "pos": {
+                        "x": 82.875,
+                        "y": 97.0
+                    },
+                    "uuid": "9eb4d0b3-6df5-4fc2-9c9d-77b69c0a05d4"
+                },
+                {
+                    "description": "1 上 [/MOT_PH] 的焊盤 TP23 B.Cu",
+                    "pos": {
+                        "x": 83.0,
+                        "y": 86.0
+                    },
+                    "uuid": "52cf0308-5ea9-43ee-a7f8-38495062f49d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "5 的非金屬化焊盤 [/MOT_PH] J2",
+                    "pos": {
+                        "x": 117.0,
+                        "y": 62.76
+                    },
+                    "uuid": "3b6a2284-749a-40bd-9322-314cdb8a23a4"
+                },
+                {
+                    "description": "1 上 [/MOT_PH] 的焊盤 TP23 B.Cu",
+                    "pos": {
+                        "x": 83.0,
+                        "y": 86.0
+                    },
+                    "uuid": "52cf0308-5ea9-43ee-a7f8-38495062f49d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 上 [/FC_PWM_ESP] 的焊盤 TP13 B.Cu",
+                    "pos": {
+                        "x": 97.0,
+                        "y": 86.0
+                    },
+                    "uuid": "8c2c3d8d-a07e-4d80-8058-8ce41227f78d"
+                },
+                {
+                    "description": "4 上 [/FC_PWM_ESP] 的焊盤 U6 F.Cu",
+                    "pos": {
+                        "x": 98.3375,
+                        "y": 98.95
+                    },
+                    "uuid": "cedcf7cf-0bd8-4024-81ef-aac9879257be"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "15 的非金屬化焊盤 [/FC_PWM_ESP] J2",
+                    "pos": {
+                        "x": 117.0,
+                        "y": 88.16
+                    },
+                    "uuid": "903d9b22-8411-49db-9195-9651b16b8d24"
+                },
+                {
+                    "description": "1 上 [/FC_PWM_ESP] 的焊盤 TP13 B.Cu",
+                    "pos": {
+                        "x": 97.0,
+                        "y": 86.0
+                    },
+                    "uuid": "8c2c3d8d-a07e-4d80-8058-8ce41227f78d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "走線 [Net-(U10-VREF)] (F.Cu), 長度: 1.6500 mm",
+                    "pos": {
+                        "x": 81.225,
+                        "y": 102.0
+                    },
+                    "uuid": "b136c14c-435c-4b76-b67a-8edc0e08aa69"
+                },
+                {
+                    "description": "5 上 [Net-(U10-VREF)] 的焊盤 U10 F.Cu",
+                    "pos": {
+                        "x": 76.8625,
+                        "y": 101.675
+                    },
+                    "uuid": "4f4b2dc1-064d-4fe2-ba22-85f8735f1e86"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "7 上 [Net-(U10-IMODE)] 的焊盤 U10 F.Cu",
+                    "pos": {
+                        "x": 76.8625,
+                        "y": 100.375
+                    },
+                    "uuid": "56b293da-a113-4483-ad27-497e5722f43f"
+                },
+                {
+                    "description": "1 上 [Net-(U10-IMODE)] 的焊盤 R41 F.Cu",
+                    "pos": {
+                        "x": 86.175,
+                        "y": 97.0
+                    },
+                    "uuid": "821bafdf-f794-4fb2-8aaf-eaec9ce7a7c8"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 上 [/MOT_OUT1] 的焊盤 TP18 B.Cu",
+                    "pos": {
+                        "x": 68.0,
+                        "y": 86.0
+                    },
+                    "uuid": "a49ebd72-9137-43c4-838b-413f63cf2932"
+                },
+                {
+                    "description": "走線 [/MOT_OUT1] (B.Cu), 長度: 2.6785 mm",
+                    "pos": {
+                        "x": 63.4012,
+                        "y": 79.9281
+                    },
+                    "uuid": "ce5092bf-f474-43c7-b10a-01b55427f5a0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "5 上 [/MOT_OUT2] 的焊盤 J7 F.Cu",
+                    "pos": {
+                        "x": 65.4,
+                        "y": 101.5
+                    },
+                    "uuid": "6dd2e5d3-ca9d-4eb1-8bb5-82e365fff309"
+                },
+                {
+                    "description": "10 上 [/MOT_OUT2] 的焊盤 U10 F.Cu",
+                    "pos": {
+                        "x": 71.1375,
+                        "y": 100.375
+                    },
+                    "uuid": "ae247384-d627-4bc4-a0ce-eca3f36b080b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "10 上 [/MOT_OUT2] 的焊盤 U10 F.Cu",
+                    "pos": {
+                        "x": 71.1375,
+                        "y": 100.375
+                    },
+                    "uuid": "ae247384-d627-4bc4-a0ce-eca3f36b080b"
+                },
+                {
+                    "description": "1 上 [/MOT_OUT2] 的焊盤 TP19 B.Cu",
+                    "pos": {
+                        "x": 71.0,
+                        "y": 86.0
+                    },
+                    "uuid": "9ab944cb-76ff-4a71-9768-ee01986e95fc"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 上 [/ARM] 的焊盤 U9 F.Cu",
+                    "pos": {
+                        "x": 96.0625,
+                        "y": 103.65
+                    },
+                    "uuid": "e8714f74-d931-4185-b8bc-13b2c2073c87"
+                },
+                {
+                    "description": "走線 [/ARM] (F.Cu), 長度: 1.0219 mm",
+                    "pos": {
+                        "x": 90.4625,
+                        "y": 103.65
+                    },
+                    "uuid": "231c2bb6-a9f5-41ec-b273-35dc1f1b2f0c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "走線 [/ARM] (B.Cu), 長度: 5.0941 mm",
+                    "pos": {
+                        "x": 97.6182,
+                        "y": 94.0884
+                    },
+                    "uuid": "60a7f41e-cbac-427f-9b6d-99fe0240588c"
+                },
+                {
+                    "description": "1 上 [/ARM] 的焊盤 TP16 B.Cu",
+                    "pos": {
+                        "x": 105.0,
+                        "y": 86.0
+                    },
+                    "uuid": "d5558741-4c44-4fba-a231-088c35babd72"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "間隙違規 (網路類 'Motor' 間隙 0.2500 mm; 實際 0.2473 mm)",
+            "items": [
+                {
+                    "description": "走線 [/MOT_OUT1] (B.Cu), 長度: 1.8775 mm",
+                    "pos": {
+                        "x": 86.5463,
+                        "y": 70.8584
+                    },
+                    "uuid": "2ca8b02a-2d35-4c66-85c8-1b894c445dda"
+                },
+                {
+                    "description": "貫孔 [/ENC_A] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 85.7519,
+                        "y": 71.1915
+                    },
+                    "uuid": "f61357c3-57d4-4333-bddf-b8363d1478c7"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (網路類 'Motor' 間隙 0.2500 mm; 實際 0.2018 mm)",
+            "items": [
+                {
+                    "description": "走線 [/MOT_OUT1] (B.Cu), 長度: 0.9477 mm",
+                    "pos": {
+                        "x": 85.8762,
+                        "y": 72.2266
+                    },
+                    "uuid": "477c38e3-abf7-45f7-b459-6ff3f04f2062"
+                },
+                {
+                    "description": "走線 [/ENC_A] (B.Cu), 長度: 16.8972 mm",
+                    "pos": {
+                        "x": 85.2994,
+                        "y": 88.5412
+                    },
+                    "uuid": "bd5e51bc-62e2-48d1-bd2c-3c82d3b961cb"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (網路類 'Motor' 間隙 0.2500 mm; 實際 0.2018 mm)",
+            "items": [
+                {
+                    "description": "走線 [/MOT_OUT1] (B.Cu), 長度: 18.0099 mm",
+                    "pos": {
+                        "x": 85.8762,
+                        "y": 90.2365
+                    },
+                    "uuid": "04a4a730-2973-469f-ba44-45a376cefcc3"
+                },
+                {
+                    "description": "走線 [/MOT_nFAULT] (B.Cu), 長度: 2.3671 mm",
+                    "pos": {
+                        "x": 86.453,
+                        "y": 85.5933
+                    },
+                    "uuid": "057a4252-51b9-4db0-8a5a-46ec4640237f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (網路類 'Motor' 間隙 0.2500 mm; 實際 0.2017 mm)",
+            "items": [
+                {
+                    "description": "走線 [/MOT_OUT1] (B.Cu), 長度: 1.1510 mm",
+                    "pos": {
+                        "x": 66.9517,
+                        "y": 69.8802
+                    },
+                    "uuid": "00c743d6-1e2d-4eac-b827-376977fa0cd1"
+                },
+                {
+                    "description": "貫孔 [GND] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 66.2,
+                        "y": 70.7
+                    },
+                    "uuid": "eba629f6-3241-4ea9-a8a0-6efe59c6d097"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.2500 mm; 實際 0.2320 mm)",
+            "items": [
+                {
+                    "description": "貫孔 [Net-(J2-GPIO40)] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 111.5827,
+                        "y": 75.9283
+                    },
+                    "uuid": "56a8e78a-55f4-451a-bd1e-afc89c33bd46"
+                },
+                {
+                    "description": "走線 [VBAT_PROT] (B.Cu), 長度: 19.9362 mm",
+                    "pos": {
+                        "x": 112.4147,
+                        "y": 56.294
+                    },
+                    "uuid": "e5148b3f-a84f-4b8d-87ce-481b774af193"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.2500 mm; 實際 0.0162 mm)",
+            "items": [
+                {
+                    "description": "走線 [/ENC_B] (B.Cu), 長度: 13.0764 mm",
+                    "pos": {
+                        "x": 66.8754,
+                        "y": 88.7847
+                    },
+                    "uuid": "40ea2f93-1709-4a23-b7f1-bab6b2456fb0"
+                },
+                {
+                    "description": "走線 [VBAT_PROT] (B.Cu), 長度: 2.4459 mm",
+                    "pos": {
+                        "x": 66.2342,
+                        "y": 79.8255
+                    },
+                    "uuid": "99fb3732-91db-41a6-b329-d5886008136d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (網路類 'Motor' 間隙 0.2500 mm; 實際 0.2444 mm)",
+            "items": [
+                {
+                    "description": "貫孔 [/ENC_A] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 85.7519,
+                        "y": 71.1915
+                    },
+                    "uuid": "f61357c3-57d4-4333-bddf-b8363d1478c7"
+                },
+                {
+                    "description": "走線 [/MOT_OUT1] (B.Cu), 長度: 0.6981 mm",
+                    "pos": {
+                        "x": 86.5463,
+                        "y": 71.5565
+                    },
+                    "uuid": "fc814ea5-dfec-4bae-ae9c-682ae0b8b789"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (網路類 'Motor' 間隙 0.2500 mm; 實際 0.2018 mm)",
+            "items": [
+                {
+                    "description": "走線 [/MOT_nFAULT] (B.Cu), 長度: 6.1601 mm",
+                    "pos": {
+                        "x": 86.453,
+                        "y": 91.7534
+                    },
+                    "uuid": "1dbe8125-6d7e-4374-b19f-a19b90088b64"
+                },
+                {
+                    "description": "走線 [/MOT_OUT1] (B.Cu), 長度: 4.9377 mm",
+                    "pos": {
+                        "x": 82.3847,
+                        "y": 93.728
+                    },
+                    "uuid": "5b6dbb25-2b6b-47f4-bcbf-286d86c25028"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (網路類 'Power' 間隙 0.2000 mm; 實際 0.1667 mm)",
+            "items": [
+                {
+                    "description": "貫孔 [/MOT_nSLEEP] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 80.401,
+                        "y": 103.7366
+                    },
+                    "uuid": "75fe8408-b79e-4f93-9790-f2836a02ed0b"
+                },
+                {
+                    "description": "走線 [+3V3] (F.Cu), 長度: 1.1174 mm",
+                    "pos": {
+                        "x": 79.8015,
+                        "y": 102.2265
+                    },
+                    "uuid": "8810ec1d-3dc0-404b-a85b-61401ee58d65"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (網路類 'Power' 間隙 0.2000 mm; 實際 0.1517 mm)",
+            "items": [
+                {
+                    "description": "貫孔 [/MOT_nSLEEP] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 79.0998,
+                        "y": 102.9495
+                    },
+                    "uuid": "49224644-2233-4277-815c-559cfe14c685"
+                },
+                {
+                    "description": "走線 [+3V3] (F.Cu), 長度: 1.1174 mm",
+                    "pos": {
+                        "x": 79.8015,
+                        "y": 102.2265
+                    },
+                    "uuid": "8810ec1d-3dc0-404b-a85b-61401ee58d65"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (網路類 'Power' 間隙 0.2000 mm; 實際 0.1975 mm)",
+            "items": [
+                {
+                    "description": "走線 [5V_DEVKIT] (F.Cu), 長度: 3.3925 mm",
+                    "pos": {
+                        "x": 96.1775,
+                        "y": 92.2725
+                    },
+                    "uuid": "48ab46dc-bad6-4ade-8a13-9508a08acb49"
+                },
+                {
+                    "description": "4 上 [unconnected-(U3-NC-Pad4)] 的焊盤 U3 F.Cu",
+                    "pos": {
+                        "x": 93.8375,
+                        "y": 91.65
+                    },
+                    "uuid": "8f480252-f065-44d6-93ec-d0b2ea3071d1"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (網路類 'Power' 間隙 0.2000 mm; 實際 0.1866 mm)",
+            "items": [
+                {
+                    "description": "走線 [5V_LOGIC] (B.Cu), 長度: 4.6652 mm",
+                    "pos": {
+                        "x": 93.9366,
+                        "y": 73.7384
+                    },
+                    "uuid": "03db23eb-eea7-43bd-b422-1aea806c6677"
+                },
+                {
+                    "description": "貫孔 [GND] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 93.2,
+                        "y": 70.7
+                    },
+                    "uuid": "8fa95bfd-44e4-44cb-9471-c85ac807e5ac"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (網路類 'Power' 間隙 0.2000 mm; 實際 0.1570 mm)",
+            "items": [
+                {
+                    "description": "貫孔 [/SERVO_PWM] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 113.9028,
+                        "y": 92.2335
+                    },
+                    "uuid": "2a38d96a-c975-4dc9-9875-02ab2faf8d2c"
+                },
+                {
+                    "description": "走線 [+3V3] (B.Cu), 長度: 14.3833 mm",
+                    "pos": {
+                        "x": 114.6098,
+                        "y": 81.3552
+                    },
+                    "uuid": "bab53484-5485-42b2-a221-bb119bb4671f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.2500 mm; 實際 0.0270 mm)",
+            "items": [
+                {
+                    "description": "走線 [/VACT_SENSE] (F.Cu), 長度: 2.9003 mm",
+                    "pos": {
+                        "x": 84.6733,
+                        "y": 89.552
+                    },
+                    "uuid": "366b7cda-a568-46f3-bded-03bb67fcfd86"
+                },
+                {
+                    "description": "走線 [V_ACT] (F.Cu), 長度: 5.7750 mm",
+                    "pos": {
+                        "x": 83.6,
+                        "y": 83.025
+                    },
+                    "uuid": "45fb1ddc-6d11-4093-9970-be51c707dc03"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.2500 mm; 實際 0.1879 mm)",
+            "items": [
+                {
+                    "description": "走線 [V_ACT] (B.Cu), 長度: 3.3337 mm",
+                    "pos": {
+                        "x": 64.3573,
+                        "y": 84.032
+                    },
+                    "uuid": "2183dcf5-15db-46f8-bab1-10d51cd7a68d"
+                },
+                {
+                    "description": "走線 [/MOT_OUT1] (B.Cu), 長度: 20.5731 mm",
+                    "pos": {
+                        "x": 65.2952,
+                        "y": 81.8221
+                    },
+                    "uuid": "65833b58-8e86-4fb1-ab9f-8cb7a2362fe1"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.2500 mm; 實際 0.1037 mm)",
+            "items": [
+                {
+                    "description": "走線 [V_ACT] (B.Cu), 長度: 10.7976 mm",
+                    "pos": {
+                        "x": 89.3668,
+                        "y": 80.8829
+                    },
+                    "uuid": "828d1596-df77-4c74-9f3b-5d7aa461e076"
+                },
+                {
+                    "description": "走線 [/MOT_IPROPI_ADC] (B.Cu), 長度: 7.9402 mm",
+                    "pos": {
+                        "x": 88.5901,
+                        "y": 69.69
+                    },
+                    "uuid": "bb04754c-78ca-4324-b723-e750643b6d9e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.2500 mm; 實際 0.1482 mm)",
+            "items": [
+                {
+                    "description": "走線 [V_ACT] (B.Cu), 長度: 3.2130 mm",
+                    "pos": {
+                        "x": 95.2529,
+                        "y": 64.1992
+                    },
+                    "uuid": "29cac274-7ea9-4a51-9722-7d62c5b2f17e"
+                },
+                {
+                    "description": "貫孔 [/MOT_IPROPI_ADC] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 94.2047,
+                        "y": 63.5403
+                    },
+                    "uuid": "bb88bcc5-31f6-4665-9aa1-5b58ad363d35"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.2500 mm; 實際 0.2037 mm)",
+            "items": [
+                {
+                    "description": "走線 [V_ACT] (B.Cu), 長度: 8.3242 mm",
+                    "pos": {
+                        "x": 89.3668,
+                        "y": 70.0853
+                    },
+                    "uuid": "974a6e98-ae64-424c-b5e0-f9c53ac05d29"
+                },
+                {
+                    "description": "走線 [/MOT_IPROPI_ADC] (B.Cu), 長度: 7.9402 mm",
+                    "pos": {
+                        "x": 88.5901,
+                        "y": 69.69
+                    },
+                    "uuid": "bb04754c-78ca-4324-b723-e750643b6d9e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.2500 mm; 實際 0.0308 mm)",
+            "items": [
+                {
+                    "description": "2 上 [Net-(U4-FB)] 的焊盤 R9 F.Cu",
+                    "pos": {
+                        "x": 83.6,
+                        "y": 81.375
+                    },
+                    "uuid": "94904b35-8969-40b5-aa0a-6b41b9b23838"
+                },
+                {
+                    "description": "走線 [V_ACT] (F.Cu), 長度: 3.0294 mm",
+                    "pos": {
+                        "x": 83.6,
+                        "y": 83.025
+                    },
+                    "uuid": "9cbc331d-5e18-4a26-a289-c9b457125375"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (網路類 'HighCurrent' 間隙 0.2000 mm; 實際 0.0842 mm)",
+            "items": [
+                {
+                    "description": "走線 [V_ACT] (F.Cu), 長度: 16.6000 mm",
+                    "pos": {
+                        "x": 83.6,
+                        "y": 88.8
+                    },
+                    "uuid": "cb37944e-b626-43af-84a3-4309feb2f935"
+                },
+                {
+                    "description": "貫孔 [VBAT_PROT] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 66.2342,
+                        "y": 89.242
+                    },
+                    "uuid": "e2db9128-d59a-47f1-af4e-5c3017b27899"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.2500 mm; 實際 0.1875 mm)",
+            "items": [
+                {
+                    "description": "1 上 [+3V3] 的焊盤 TP8 B.Cu",
+                    "pos": {
+                        "x": 113.0,
+                        "y": 81.0
+                    },
+                    "uuid": "77da7b76-16ec-4937-8cda-4aa42c445c74"
+                },
+                {
+                    "description": "走線 [VBAT_PROT] (B.Cu), 長度: 4.8117 mm",
+                    "pos": {
+                        "x": 111.6625,
+                        "y": 76.9824
+                    },
+                    "uuid": "a4d94b29-08f4-48e5-85e8-a84489f947d5"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.2500 mm; 實際 0.1061 mm)",
+            "items": [
+                {
+                    "description": "走線 [VBAT_PROT] (B.Cu), 長度: 0.1474 mm",
+                    "pos": {
+                        "x": 64.5047,
+                        "y": 78.096
+                    },
+                    "uuid": "5d9426ea-395b-4b8f-a5c6-1587f5f62a3b"
+                },
+                {
+                    "description": "走線 [/MOT_OUT1] (B.Cu), 長度: 5.9166 mm",
+                    "pos": {
+                        "x": 63.4012,
+                        "y": 74.0115
+                    },
+                    "uuid": "de410e69-9f50-47a2-bc89-0fe7926592f8"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (網路類 'HighCurrent' 間隙 0.2000 mm; 實際 0.1124 mm)",
+            "items": [
+                {
+                    "description": "走線 [VBAT_PROT] (B.Cu), 長度: 0.5330 mm",
+                    "pos": {
+                        "x": 91.4672,
+                        "y": 69.5581
+                    },
+                    "uuid": "10d6edc2-97cf-4228-a1d4-e87c7721c761"
+                },
+                {
+                    "description": "走線 [V_ACT] (B.Cu), 長度: 8.3242 mm",
+                    "pos": {
+                        "x": 89.3668,
+                        "y": 70.0853
+                    },
+                    "uuid": "974a6e98-ae64-424c-b5e0-f9c53ac05d29"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (網路類 'HighCurrent' 間隙 0.2000 mm; 實際 0.0124 mm)",
+            "items": [
+                {
+                    "description": "走線 [VBAT_PROT] (B.Cu), 長度: 7.8246 mm",
+                    "pos": {
+                        "x": 97.0,
+                        "y": 64.0253
+                    },
+                    "uuid": "0282efbf-3b38-4e9c-989e-c7b1a79d4ec6"
+                },
+                {
+                    "description": "走線 [V_ACT] (B.Cu), 長度: 3.2130 mm",
+                    "pos": {
+                        "x": 95.2529,
+                        "y": 64.1992
+                    },
+                    "uuid": "29cac274-7ea9-4a51-9722-7d62c5b2f17e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (網路類 'HighCurrent' 間隙 0.2000 mm; 實際 0.1842 mm)",
+            "items": [
+                {
+                    "description": "貫孔 [VBAT_PROT] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 66.2342,
+                        "y": 89.242
+                    },
+                    "uuid": "e2db9128-d59a-47f1-af4e-5c3017b27899"
+                },
+                {
+                    "description": "走線 [V_ACT] (F.Cu), 長度: 8.3000 mm",
+                    "pos": {
+                        "x": 67.0,
+                        "y": 88.8
+                    },
+                    "uuid": "e7e8957d-8330-4e1d-86da-5a03691a38bb"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.2500 mm; 實際 0.0875 mm)",
+            "items": [
+                {
+                    "description": "7 上 [GND] 的焊盤 D1 F.Cu",
+                    "pos": {
+                        "x": 96.6,
+                        "y": 54.8
+                    },
+                    "uuid": "1dee951e-c08e-4d27-bfb9-275b0b7f7dec"
+                },
+                {
+                    "description": "走線 [VBAT_PROT] (F.Cu), 長度: 0.1143 mm",
+                    "pos": {
+                        "x": 97.4875,
+                        "y": 54.15
+                    },
+                    "uuid": "fc476fce-8dde-4fad-8032-3145e5fa1222"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.2500 mm; 實際 0.1750 mm)",
+            "items": [
+                {
+                    "description": "5 上 [Net-(Q1-G)] 的焊盤 U1 F.Cu",
+                    "pos": {
+                        "x": 93.1375,
+                        "y": 60.0
+                    },
+                    "uuid": "4e547555-be58-462c-b93a-ea3834c15359"
+                },
+                {
+                    "description": "走線 [VBAT_PROT] (F.Cu), 長度: 3.5375 mm",
+                    "pos": {
+                        "x": 96.8,
+                        "y": 61.075
+                    },
+                    "uuid": "f25c58ac-ec27-45d7-9719-be2e60c87a53"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.2500 mm; 實際 0.0875 mm)",
+            "items": [
+                {
+                    "description": "7 上 [GND] 的焊盤 D1 F.Cu",
+                    "pos": {
+                        "x": 96.6,
+                        "y": 54.8
+                    },
+                    "uuid": "1dee951e-c08e-4d27-bfb9-275b0b7f7dec"
+                },
+                {
+                    "description": "走線 [VBAT_PROT] (F.Cu), 長度: 0.1616 mm",
+                    "pos": {
+                        "x": 97.6018,
+                        "y": 54.2643
+                    },
+                    "uuid": "f11d43a5-4013-4715-bd34-446bf9ab5064"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.2500 mm; 實際 0.1515 mm)",
+            "items": [
+                {
+                    "description": "2 上 [Net-(D2-A)] 的焊盤 R1 F.Cu",
+                    "pos": {
+                        "x": 110.825,
+                        "y": 53.0
+                    },
+                    "uuid": "dca34f76-85ef-4b52-9f12-49d2e303f320"
+                },
+                {
+                    "description": "走線 [VBAT_PROT] (F.Cu), 長度: 0.7560 mm",
+                    "pos": {
+                        "x": 109.175,
+                        "y": 53.0
+                    },
+                    "uuid": "ea143869-25d3-4302-bb92-bc21c75f0f28"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.2500 mm; 實際 0.0018 mm)",
+            "items": [
+                {
+                    "description": "7 上 [GND] 的焊盤 D1 F.Cu",
+                    "pos": {
+                        "x": 96.6,
+                        "y": 54.8
+                    },
+                    "uuid": "1dee951e-c08e-4d27-bfb9-275b0b7f7dec"
+                },
+                {
+                    "description": "走線 [VBAT_PROT] (F.Cu), 長度: 0.5357 mm",
+                    "pos": {
+                        "x": 97.6018,
+                        "y": 54.8
+                    },
+                    "uuid": "ba4f9748-db02-42e7-b9b3-d6396cd139e0"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (網路類 'HighCurrent' 間隙 0.2000 mm; 實際 0.0882 mm)",
+            "items": [
+                {
+                    "description": "走線 [VBAT_PROT] (F.Cu), 長度: 2.9451 mm",
+                    "pos": {
+                        "x": 67.6518,
+                        "y": 80.1785
+                    },
+                    "uuid": "aa83ed41-647d-463f-893c-770861579a47"
+                },
+                {
+                    "description": "走線 [V_ACT] (F.Cu), 長度: 8.3000 mm",
+                    "pos": {
+                        "x": 67.0,
+                        "y": 88.8
+                    },
+                    "uuid": "e7e8957d-8330-4e1d-86da-5a03691a38bb"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.2500 mm; 實際 0.0875 mm)",
+            "items": [
+                {
+                    "description": "7 上 [GND] 的焊盤 D1 F.Cu",
+                    "pos": {
+                        "x": 96.6,
+                        "y": 54.8
+                    },
+                    "uuid": "1dee951e-c08e-4d27-bfb9-275b0b7f7dec"
+                },
+                {
+                    "description": "走線 [VBAT_PROT] (F.Cu), 長度: 0.1616 mm",
+                    "pos": {
+                        "x": 97.6018,
+                        "y": 55.3357
+                    },
+                    "uuid": "b67b466b-c690-4bcb-8ed4-58bd9aefbd86"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.2500 mm; 實際 0.0018 mm)",
+            "items": [
+                {
+                    "description": "7 上 [GND] 的焊盤 D1 F.Cu",
+                    "pos": {
+                        "x": 96.6,
+                        "y": 54.8
+                    },
+                    "uuid": "1dee951e-c08e-4d27-bfb9-275b0b7f7dec"
+                },
+                {
+                    "description": "走線 [VBAT_PROT] (F.Cu), 長度: 0.7018 mm",
+                    "pos": {
+                        "x": 97.6018,
+                        "y": 54.15
+                    },
+                    "uuid": "a60c1af1-6e1a-4342-b335-06ec2246501b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (網路類 'HighCurrent' 間隙 0.2000 mm; 實際 0.0518 mm)",
+            "items": [
+                {
+                    "description": "走線 [VBAT_PROT] (F.Cu), 長度: 0.8116 mm",
+                    "pos": {
+                        "x": 68.2257,
+                        "y": 83.5227
+                    },
+                    "uuid": "9ffec902-4d0b-4ef3-95b5-882715621339"
+                },
+                {
+                    "description": "走線 [V_ACT] (F.Cu), 長度: 8.3000 mm",
+                    "pos": {
+                        "x": 67.0,
+                        "y": 88.8
+                    },
+                    "uuid": "e7e8957d-8330-4e1d-86da-5a03691a38bb"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.2500 mm; 實際 0.2345 mm)",
+            "items": [
+                {
+                    "description": "走線 [VBAT_PROT] (F.Cu), 長度: 6.2889 mm",
+                    "pos": {
+                        "x": 72.0979,
+                        "y": 72.9345
+                    },
+                    "uuid": "9bcda7a6-512c-48e4-95cc-8db84e980338"
+                },
+                {
+                    "description": "2 上 [GND] 的焊盤 C17 F.Cu",
+                    "pos": {
+                        "x": 69.6,
+                        "y": 71.525
+                    },
+                    "uuid": "d728d0d5-684f-4f71-80e2-bff879bfe210"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.2500 mm; 實際 0.0661 mm)",
+            "items": [
+                {
+                    "description": "7 上 [GND] 的焊盤 D1 F.Cu",
+                    "pos": {
+                        "x": 96.6,
+                        "y": 54.8
+                    },
+                    "uuid": "1dee951e-c08e-4d27-bfb9-275b0b7f7dec"
+                },
+                {
+                    "description": "走線 [VBAT_PROT] (F.Cu), 長度: 3.2339 mm",
+                    "pos": {
+                        "x": 100.9,
+                        "y": 55.4
+                    },
+                    "uuid": "664ed0c1-2250-4fb8-a416-37db6d66e758"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (網路類 'HighCurrent' 間隙 0.2000 mm; 實際 0.0196 mm)",
+            "items": [
+                {
+                    "description": "走線 [VBAT_PROT] (F.Cu), 長度: 1.9522 mm",
+                    "pos": {
+                        "x": 71.9625,
+                        "y": 91.0
+                    },
+                    "uuid": "972d26eb-6c81-4100-9721-18a0833dcb68"
+                },
+                {
+                    "description": "走線 [V_ACT] (F.Cu), 長度: 16.6000 mm",
+                    "pos": {
+                        "x": 83.6,
+                        "y": 88.8
+                    },
+                    "uuid": "cb37944e-b626-43af-84a3-4309feb2f935"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (網路類 'HighCurrent' 間隙 0.2000 mm; 實際 0.1064 mm)",
+            "items": [
+                {
+                    "description": "走線 [VBAT_PROT] (F.Cu), 長度: 0.5340 mm",
+                    "pos": {
+                        "x": 66.6118,
+                        "y": 89.6196
+                    },
+                    "uuid": "6854d1a8-b3f9-4ef3-800f-7a759c79943d"
+                },
+                {
+                    "description": "2 上 [VM] 的焊盤 R14 F.Cu",
+                    "pos": {
+                        "x": 66.9625,
+                        "y": 91.0
+                    },
+                    "uuid": "a5307845-c79c-4767-86a0-d4f4db2ec2c5"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (網路類 'HighCurrent' 間隙 0.2000 mm; 實際 0.0518 mm)",
+            "items": [
+                {
+                    "description": "走線 [VBAT_PROT] (F.Cu), 長度: 2.7703 mm",
+                    "pos": {
+                        "x": 67.6518,
+                        "y": 82.9488
+                    },
+                    "uuid": "503e3798-0d62-4314-893e-a95e26322ffc"
+                },
+                {
+                    "description": "走線 [V_ACT] (F.Cu), 長度: 8.3000 mm",
+                    "pos": {
+                        "x": 67.0,
+                        "y": 88.8
+                    },
+                    "uuid": "e7e8957d-8330-4e1d-86da-5a03691a38bb"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.2500 mm; 實際 0.0875 mm)",
+            "items": [
+                {
+                    "description": "7 上 [GND] 的焊盤 D1 F.Cu",
+                    "pos": {
+                        "x": 96.6,
+                        "y": 54.8
+                    },
+                    "uuid": "1dee951e-c08e-4d27-bfb9-275b0b7f7dec"
+                },
+                {
+                    "description": "走線 [VBAT_PROT] (F.Cu), 長度: 0.1143 mm",
+                    "pos": {
+                        "x": 97.4875,
+                        "y": 54.8
+                    },
+                    "uuid": "4e7c3e5a-9e22-4c66-bd12-cda0f615eb8b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.2500 mm; 實際 0.1515 mm)",
+            "items": [
+                {
+                    "description": "走線 [VBAT_PROT] (F.Cu), 長度: 0.0543 mm",
+                    "pos": {
+                        "x": 109.7096,
+                        "y": 53.5346
+                    },
+                    "uuid": "400ef803-6448-4350-85e6-58e7c21b83fa"
+                },
+                {
+                    "description": "2 上 [Net-(D2-A)] 的焊盤 R1 F.Cu",
+                    "pos": {
+                        "x": 110.825,
+                        "y": 53.0
+                    },
+                    "uuid": "dca34f76-85ef-4b52-9f12-49d2e303f320"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.2500 mm; 實際 0.0018 mm)",
+            "items": [
+                {
+                    "description": "7 上 [GND] 的焊盤 D1 F.Cu",
+                    "pos": {
+                        "x": 96.6,
+                        "y": 54.8
+                    },
+                    "uuid": "1dee951e-c08e-4d27-bfb9-275b0b7f7dec"
+                },
+                {
+                    "description": "走線 [VBAT_PROT] (F.Cu), 長度: 0.0909 mm",
+                    "pos": {
+                        "x": 97.6661,
+                        "y": 55.4
+                    },
+                    "uuid": "2d4d0cb9-5500-43ef-a6c3-9b5f8ee71260"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.2500 mm; 實際 0.2250 mm)",
+            "items": [
+                {
+                    "description": "走線 [VBAT_PROT] (F.Cu), 長度: 0.1768 mm",
+                    "pos": {
+                        "x": 93.2625,
+                        "y": 61.075
+                    },
+                    "uuid": "2ca151f4-9302-4279-89c5-567ff6816c3a"
+                },
+                {
+                    "description": "走線 [Net-(Q1-G)] (F.Cu), 長度: 0.5202 mm",
+                    "pos": {
+                        "x": 93.1375,
+                        "y": 60.0
+                    },
+                    "uuid": "302ec30b-568d-43e7-96f0-6ca20878fc08"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.2500 mm; 實際 0.0875 mm)",
+            "items": [
+                {
+                    "description": "走線 [VBAT_PROT] (F.Cu), 長度: 0.8594 mm",
+                    "pos": {
+                        "x": 98.0952,
+                        "y": 56.0577
+                    },
+                    "uuid": "1bf714db-f645-40c8-8881-ce156a62ae48"
+                },
+                {
+                    "description": "7 上 [GND] 的焊盤 D1 F.Cu",
+                    "pos": {
+                        "x": 96.6,
+                        "y": 54.8
+                    },
+                    "uuid": "1dee951e-c08e-4d27-bfb9-275b0b7f7dec"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.2500 mm; 實際 0.2118 mm)",
+            "items": [
+                {
+                    "description": "走線 [VBAT_PROT] (F.Cu), 長度: 16.5259 mm",
+                    "pos": {
+                        "x": 91.4672,
+                        "y": 70.0911
+                    },
+                    "uuid": "2122d2ce-37d8-4bf2-8ad6-be3e9e918207"
+                },
+                {
+                    "description": "貫孔 [/MOT_nFAULT] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 88.4145,
+                        "y": 68.9793
+                    },
+                    "uuid": "986818d7-fbd8-4574-ae41-9407cd3f6372"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (網路類 'HighCurrent' 間隙 0.2000 mm; 實際 0.1054 mm)",
+            "items": [
+                {
+                    "description": "走線 [VBAT_PROT] (F.Cu), 長度: 3.9703 mm",
+                    "pos": {
+                        "x": 70.5821,
+                        "y": 89.6196
+                    },
+                    "uuid": "1939e020-42ef-4f21-a572-849e9c2e2e9d"
+                },
+                {
+                    "description": "2 上 [VM] 的焊盤 R15 F.Cu",
+                    "pos": {
+                        "x": 69.0375,
+                        "y": 91.0
+                    },
+                    "uuid": "6bd6dfe1-1a22-45f2-a48b-4b3ff0689ef8"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.2500 mm; 實際 0.0018 mm)",
+            "items": [
+                {
+                    "description": "走線 [VBAT_PROT] (F.Cu), 長度: 0.5357 mm",
+                    "pos": {
+                        "x": 97.6018,
+                        "y": 54.8
+                    },
+                    "uuid": "04817fcb-303b-4c2b-872c-7589fab39a6d"
+                },
+                {
+                    "description": "7 上 [GND] 的焊盤 D1 F.Cu",
+                    "pos": {
+                        "x": 96.6,
+                        "y": 54.8
+                    },
+                    "uuid": "1dee951e-c08e-4d27-bfb9-275b0b7f7dec"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.2500 mm; 實際 0.1458 mm)",
+            "items": [
+                {
+                    "description": "走線 [VBAT_PROT] (F.Cu), 長度: 11.1250 mm",
+                    "pos": {
+                        "x": 108.7268,
+                        "y": 53.4482
+                    },
+                    "uuid": "099f8f97-a546-483f-9d9b-6f243782a38c"
+                },
+                {
+                    "description": "7 上 [GND] 的焊盤 D1 F.Cu",
+                    "pos": {
+                        "x": 96.6,
+                        "y": 54.8
+                    },
+                    "uuid": "1dee951e-c08e-4d27-bfb9-275b0b7f7dec"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (網路類 'Motor' 間隙 0.2500 mm; 實際 0.2019 mm)",
+            "items": [
+                {
+                    "description": "5 上 [/MOT_OUT2] 的焊盤 J7 F.Cu",
+                    "pos": {
+                        "x": 65.4,
+                        "y": 101.5
+                    },
+                    "uuid": "6dd2e5d3-ca9d-4eb1-8bb5-82e365fff309"
+                },
+                {
+                    "description": "走線 [Net-(J7-Pin_4)] (F.Cu), 長度: 0.8671 mm",
+                    "pos": {
+                        "x": 64.9506,
+                        "y": 100.5
+                    },
+                    "uuid": "72a04481-0184-438c-8a0e-0662af2ea5f2"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.2500 mm; 實際 0.0018 mm)",
+            "items": [
+                {
+                    "description": "走線 [VBAT_PROT] (F.Cu), 長度: 3.8650 mm",
+                    "pos": {
+                        "x": 97.6018,
+                        "y": 53.4482
+                    },
+                    "uuid": "060e1947-f4a0-4845-be50-ab469a19c720"
+                },
+                {
+                    "description": "1 上 [GND] 的焊盤 D1 F.Cu",
+                    "pos": {
+                        "x": 95.7125,
+                        "y": 54.15
+                    },
+                    "uuid": "0b2b20df-615e-4d91-8c5c-ac3f45225671"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (網路類 'Motor' 間隙 0.2500 mm; 實際 0.2182 mm)",
+            "items": [
+                {
+                    "description": "走線 [Net-(J7-Pin_4)] (F.Cu), 長度: 0.1661 mm",
+                    "pos": {
+                        "x": 64.3375,
+                        "y": 101.1131
+                    },
+                    "uuid": "5e00fbc3-c3f1-4e22-b632-396bff13f3aa"
+                },
+                {
+                    "description": "5 上 [/MOT_OUT2] 的焊盤 J7 F.Cu",
+                    "pos": {
+                        "x": 65.4,
+                        "y": 101.5
+                    },
+                    "uuid": "6dd2e5d3-ca9d-4eb1-8bb5-82e365fff309"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (網路類 'Motor' 間隙 0.2500 mm; 實際 0.2182 mm)",
+            "items": [
+                {
+                    "description": "走線 [Net-(J7-Pin_4)] (F.Cu), 長度: 0.2022 mm",
+                    "pos": {
+                        "x": 64.3375,
+                        "y": 101.2792
+                    },
+                    "uuid": "12af5ca4-a7d0-467f-be32-9945a78bb96a"
+                },
+                {
+                    "description": "5 上 [/MOT_OUT2] 的焊盤 J7 F.Cu",
+                    "pos": {
+                        "x": 65.4,
+                        "y": 101.5
+                    },
+                    "uuid": "6dd2e5d3-ca9d-4eb1-8bb5-82e365fff309"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (網路類 'Power' 間隙 0.2000 mm; 實際 0.1533 mm)",
+            "items": [
+                {
+                    "description": "走線 [+3V3] (F.Cu), 長度: 0.6271 mm",
+                    "pos": {
+                        "x": 66.3663,
+                        "y": 111.3049
+                    },
+                    "uuid": "ea5ad1ca-fdec-4443-b962-86bf1aa86139"
+                },
+                {
+                    "description": "1 上 [/ENC_B] 的焊盤 C37 F.Cu",
+                    "pos": {
+                        "x": 66.825,
+                        "y": 110.4
+                    },
+                    "uuid": "f0a8906a-42d0-4238-8e22-acf5c2748428"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (網路類 'Power' 間隙 0.2000 mm; 實際 0.1518 mm)",
+            "items": [
+                {
+                    "description": "走線 [+3V3] (F.Cu), 長度: 0.9050 mm",
+                    "pos": {
+                        "x": 80.242,
+                        "y": 113.528
+                    },
+                    "uuid": "a8622c67-d4a3-442d-ae51-3bc34b4994c2"
+                },
+                {
+                    "description": "走線 [/FC_RX_OUT] (F.Cu), 長度: 1.6057 mm",
+                    "pos": {
+                        "x": 80.625,
+                        "y": 112.4
+                    },
+                    "uuid": "cffb192a-2d72-4c24-92c8-f55e8b736a3d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (網路類 'Power' 間隙 0.2000 mm; 實際 0.1799 mm)",
+            "items": [
+                {
+                    "description": "走線 [+3V3] (F.Cu), 長度: 2.8038 mm",
+                    "pos": {
+                        "x": 69.1701,
+                        "y": 111.3049
+                    },
+                    "uuid": "7554d73c-e1df-4cc6-871d-084d24c84790"
+                },
+                {
+                    "description": "2 上 [GND] 的焊盤 C37 F.Cu",
+                    "pos": {
+                        "x": 68.375,
+                        "y": 110.4
+                    },
+                    "uuid": "87345171-defb-46b2-a8e3-edf78938ef94"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (網路類 'Power' 間隙 0.2000 mm; 實際 0.1889 mm)",
+            "items": [
+                {
+                    "description": "走線 [+3V3] (F.Cu), 長度: 1.5004 mm",
+                    "pos": {
+                        "x": 102.8361,
+                        "y": 99.6518
+                    },
+                    "uuid": "76ebf98e-42d6-420c-ba34-e53ec6c8ba91"
+                },
+                {
+                    "description": "4 上 [/ARM] 的焊盤 U7 F.Cu",
+                    "pos": {
+                        "x": 103.9375,
+                        "y": 98.95
+                    },
+                    "uuid": "f13dae8d-129e-4c25-afd9-5e387b3d223c"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (網路類 'Power' 間隙 0.2000 mm; 實際 0.1846 mm)",
+            "items": [
+                {
+                    "description": "走線 [+3V3] (F.Cu), 長度: 2.0058 mm",
+                    "pos": {
+                        "x": 107.9096,
+                        "y": 65.3654
+                    },
+                    "uuid": "73220130-ae3a-4989-b572-cc57e1a08e0c"
+                },
+                {
+                    "description": "2 上 [GND] 的焊盤 C22 F.Cu",
+                    "pos": {
+                        "x": 107.0,
+                        "y": 64.725
+                    },
+                    "uuid": "a0475f26-41da-4c34-a362-06f9b6f08144"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (網路類 'Power' 間隙 0.2000 mm; 實際 0.1587 mm)",
+            "items": [
+                {
+                    "description": "走線 [+3V3] (F.Cu), 長度: 1.7147 mm",
+                    "pos": {
+                        "x": 90.9425,
+                        "y": 101.2
+                    },
+                    "uuid": "63e4d897-548b-4034-8c52-98bf77a6a425"
+                },
+                {
+                    "description": "貫孔 [GND] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 91.5951,
+                        "y": 99.5451
+                    },
+                    "uuid": "cc98045a-13da-4ee2-825f-4f6c4fc35b51"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (網路類 'Power' 間隙 0.2000 mm; 實際 0.1988 mm)",
+            "items": [
+                {
+                    "description": "走線 [+3V3] (F.Cu), 長度: 2.7047 mm",
+                    "pos": {
+                        "x": 96.425,
+                        "y": 101.7375
+                    },
+                    "uuid": "5af85f61-5a57-441d-957f-06e877b57399"
+                },
+                {
+                    "description": "貫孔 [/MOT_EN_REQ] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 98.1657,
+                        "y": 102.4192
+                    },
+                    "uuid": "efd76334-bb46-433b-bc2b-72f786975968"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (網路類 'Power' 間隙 0.2000 mm; 實際 0.1518 mm)",
+            "items": [
+                {
+                    "description": "走線 [+3V3] (F.Cu), 長度: 7.8604 mm",
+                    "pos": {
+                        "x": 110.6965,
+                        "y": 99.6518
+                    },
+                    "uuid": "3c58bec2-913b-40c8-a951-233cfec91f6c"
+                },
+                {
+                    "description": "4 上 [/ARM] 的焊盤 U7 F.Cu",
+                    "pos": {
+                        "x": 103.9375,
+                        "y": 98.95
+                    },
+                    "uuid": "f13dae8d-129e-4c25-afd9-5e387b3d223c"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (網路類 'Power' 間隙 0.2000 mm; 實際 0.1518 mm)",
+            "items": [
+                {
+                    "description": "走線 [+3V3] (F.Cu), 長度: 1.5160 mm",
+                    "pos": {
+                        "x": 79.17,
+                        "y": 114.6
+                    },
+                    "uuid": "0483455c-cb9c-42bc-a614-3224e0c14934"
+                },
+                {
+                    "description": "走線 [/FC_RX_OUT] (F.Cu), 長度: 1.6057 mm",
+                    "pos": {
+                        "x": 80.625,
+                        "y": 112.4
+                    },
+                    "uuid": "cffb192a-2d72-4c24-92c8-f55e8b736a3d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (網路類 'Motor' 間隙 0.2500 mm; 實際 0.2157 mm)",
+            "items": [
+                {
+                    "description": "貫孔 [GND] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 66.2,
+                        "y": 70.7
+                    },
+                    "uuid": "eba629f6-3241-4ea9-a8a0-6efe59c6d097"
+                },
+                {
+                    "description": "走線 [/MOT_OUT1] (B.Cu), 長度: 0.8381 mm",
+                    "pos": {
+                        "x": 66.9517,
+                        "y": 71.0312
+                    },
+                    "uuid": "f15ce303-89db-49a9-b010-ed6c99c46008"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (網路類 'Power' 間隙 0.2000 mm; 實際 0.1636 mm)",
+            "items": [
+                {
+                    "description": "貫孔 [GND] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 91.5951,
+                        "y": 99.5451
+                    },
+                    "uuid": "cc98045a-13da-4ee2-825f-4f6c4fc35b51"
+                },
+                {
+                    "description": "走線 [+3V3] (F.Cu), 長度: 1.7058 mm",
+                    "pos": {
+                        "x": 92.155,
+                        "y": 99.9875
+                    },
+                    "uuid": "f1e80534-ae30-4d85-aff4-bfdc542cb4d3"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (網路類 'Power' 間隙 0.2000 mm; 實際 0.1517 mm)",
+            "items": [
+                {
+                    "description": "貫孔 [GND] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 98.7722,
+                        "y": 97.9692
+                    },
+                    "uuid": "a5f84c0d-e33d-4c1a-be9e-67c869cd94f9"
+                },
+                {
+                    "description": "走線 [+3V3] (F.Cu), 長度: 1.0604 mm",
+                    "pos": {
+                        "x": 99.5951,
+                        "y": 97.7998
+                    },
+                    "uuid": "c97cdae9-9803-4caa-8341-0f58ee2275de"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (網路類 'Power' 間隙 0.2000 mm; 實際 0.1534 mm)",
+            "items": [
+                {
+                    "description": "貫孔 [GND] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 114.7137,
+                        "y": 62.2127
+                    },
+                    "uuid": "7ee1dc05-ec5d-44a1-ba4a-a2c8568b8730"
+                },
+                {
+                    "description": "走線 [+3V3] (B.Cu), 長度: 11.1514 mm",
+                    "pos": {
+                        "x": 114.0103,
+                        "y": 58.1297
+                    },
+                    "uuid": "dea3aa2f-6924-4657-a048-6ff0eddf3c04"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.2500 mm; 實際 0.1517 mm)",
+            "items": [
+                {
+                    "description": "走線 [/MOT_IPROPI_ADC] (B.Cu), 長度: 13.7279 mm",
+                    "pos": {
+                        "x": 88.5901,
+                        "y": 83.4179
+                    },
+                    "uuid": "360a9594-62a8-47f7-a953-d8b695ef6618"
+                },
+                {
+                    "description": "走線 [V_ACT] (B.Cu), 長度: 8.3242 mm",
+                    "pos": {
+                        "x": 89.3668,
+                        "y": 70.0853
+                    },
+                    "uuid": "974a6e98-ae64-424c-b5e0-f9c53ac05d29"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "走線寬度 (電路板中的約束 最小寬度 0.2000 mm; 實際 0.1500 mm)",
+            "items": [
+                {
+                    "description": "走線 [Net-(J7-Pin_4)] (F.Cu), 長度: 0.2022 mm",
+                    "pos": {
+                        "x": 64.3375,
+                        "y": 101.2792
+                    },
+                    "uuid": "12af5ca4-a7d0-467f-be32-9945a78bb96a"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "走線寬度 (電路板中的約束 最小寬度 0.2000 mm; 實際 0.1500 mm)",
+            "items": [
+                {
+                    "description": "走線 [Net-(J7-Pin_4)] (F.Cu), 長度: 0.1661 mm",
+                    "pos": {
+                        "x": 64.3375,
+                        "y": 101.1131
+                    },
+                    "uuid": "5e00fbc3-c3f1-4e22-b632-396bff13f3aa"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "走線寬度 (規則 'Motor output minimum width' 最小寬度 0.4000 mm; 實際 0.3998 mm)",
+            "items": [
+                {
+                    "description": "走線 [/MOT_OUT1] (F.Cu), 長度: 1.5958 mm",
+                    "pos": {
+                        "x": 76.8625,
+                        "y": 98.1292
+                    },
+                    "uuid": "c9c2011e-a0d7-4aaf-8615-ade3de0e64c6"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "走線寬度 (規則 'HighCurrent minimum width' 最小寬度 0.3000 mm; 實際 0.2500 mm)",
+            "items": [
+                {
+                    "description": "走線 [/VBAT_FUSED] (F.Cu), 長度: 0.1118 mm",
+                    "pos": {
+                        "x": 90.56,
+                        "y": 55.13
+                    },
+                    "uuid": "18494487-3857-478f-9533-92c32c9541a5"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "緩釋熱焊盤 (花焊盤) 與覆銅的連接不完整 (層 F.Cu; 覆銅 最小引線數量 2; 實際 1)",
+            "items": [
+                {
+                    "description": "區域「GND_TOP」[GND] 在 F.Cu 上，優先權 0",
+                    "pos": {
+                        "x": 60.3,
+                        "y": 50.3
+                    },
+                    "uuid": "24d5ac55-f2c9-4126-8632-f3960673dc64"
+                },
+                {
+                    "description": "22 的非金屬化焊盤 [GND] J2",
+                    "pos": {
+                        "x": 117.0,
+                        "y": 105.94
+                    },
+                    "uuid": "c8cbe1fc-cfd8-49e4-9cbc-cf8c31040b55"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "走線 [V_ACT] (F.Cu), 長度: 0.0707 mm",
+                    "pos": {
+                        "x": 73.725,
+                        "y": 88.8
+                    },
+                    "uuid": "1b2b6d19-7e9b-4e94-b8d0-47b58f088ca0"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Edge.Cuts 上的 矩形",
+                    "pos": {
+                        "x": 60.0,
+                        "y": 50.0
+                    },
+                    "uuid": "96853dfd-988f-49ba-b63e-7df5896621b7"
+                },
+                {
+                    "description": "封裝 J2 (J1),",
+                    "pos": {
+                        "x": 117.0,
+                        "y": 49.6
+                    },
+                    "uuid": "a1ab605b-a85d-493e-a3b6-e7741774353a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Edge.Cuts 上的 矩形",
+                    "pos": {
+                        "x": 60.0,
+                        "y": 50.0
+                    },
+                    "uuid": "96853dfd-988f-49ba-b63e-7df5896621b7"
+                },
+                {
+                    "description": "封裝 J2 (J3),",
+                    "pos": {
+                        "x": 139.86,
+                        "y": 49.6
+                    },
+                    "uuid": "f8ed0fce-e1f4-4913-81f0-071bec4598e8"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Edge.Cuts 上的 矩形",
+                    "pos": {
+                        "x": 60.0,
+                        "y": 50.0
+                    },
+                    "uuid": "96853dfd-988f-49ba-b63e-7df5896621b7"
+                },
+                {
+                    "description": "J1 的參考欄位",
+                    "pos": {
+                        "x": 60.0,
+                        "y": 58.4
+                    },
+                    "uuid": "e99a674c-dabe-4f43-b4e2-50c3b3ea8ec0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 線段 D2",
+                    "pos": {
+                        "x": 114.785,
+                        "y": 52.265
+                    },
+                    "uuid": "70e22b2f-5222-4548-81de-b9550c08a0aa"
+                },
+                {
+                    "description": "F.Silkscreen 上的 線段 J2",
+                    "pos": {
+                        "x": 114.8,
+                        "y": 51.27
+                    },
+                    "uuid": "f93be52e-e0b0-4f52-ac32-5ff9068d89b5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 線段 D2",
+                    "pos": {
+                        "x": 114.785,
+                        "y": 53.735
+                    },
+                    "uuid": "0888f303-5952-42db-9bd6-412c06a9e961"
+                },
+                {
+                    "description": "F.Silkscreen 上的 線段 J2",
+                    "pos": {
+                        "x": 114.8,
+                        "y": 51.27
+                    },
+                    "uuid": "f93be52e-e0b0-4f52-ac32-5ff9068d89b5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "C7 的參考欄位",
+                    "pos": {
+                        "x": 105.0,
+                        "y": 84.25
+                    },
+                    "uuid": "95017d92-6f2a-4944-959d-f8b43ed3b56c"
+                },
+                {
+                    "description": "F.Silkscreen 上的 線段 C6",
+                    "pos": {
+                        "x": 104.288748,
+                        "y": 84.61
+                    },
+                    "uuid": "c757d188-d646-40a8-86f2-a0c27a24502f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 線段 C8",
+                    "pos": {
+                        "x": 105.30942,
+                        "y": 82.06
+                    },
+                    "uuid": "36b7be70-3b9e-4413-8fc1-2fa7a4ac00b6"
+                },
+                {
+                    "description": "C6 的參考欄位",
+                    "pos": {
+                        "x": 105.0,
+                        "y": 81.85
+                    },
+                    "uuid": "3f7cea4f-9746-4059-8df5-3cddf0be1982"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "C10 的參考欄位",
+                    "pos": {
+                        "x": 94.3,
+                        "y": 73.0
+                    },
+                    "uuid": "75de330f-6f27-48a3-93f5-2ab12291817c"
+                },
+                {
+                    "description": "F.Silkscreen 上的 線段 C11",
+                    "pos": {
+                        "x": 94.56,
+                        "y": 73.711252
+                    },
+                    "uuid": "9fd0bef5-0636-4549-9f2b-bfe36a7c30f7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "J9 的參考欄位",
+                    "pos": {
+                        "x": 96.0,
+                        "y": 116.7
+                    },
+                    "uuid": "2fa34a4e-941c-4e3a-a759-56acdc4ba761"
+                },
+                {
+                    "description": "F.Silkscreen 上的 線段 D13",
+                    "pos": {
+                        "x": 96.7,
+                        "y": 116.8
+                    },
+                    "uuid": "ed38995d-91a1-46b8-8e11-61acd9a2cf26"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 線段 C24",
+                    "pos": {
+                        "x": 97.05942,
+                        "y": 101.71
+                    },
+                    "uuid": "dded569d-465b-4c2b-af18-041bab851445"
+                },
+                {
+                    "description": "U9 的參考欄位",
+                    "pos": {
+                        "x": 97.2,
+                        "y": 102.2
+                    },
+                    "uuid": "f29d610d-7c5b-47d3-ab82-3fe03d8e4dd7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "J10 的參考欄位",
+                    "pos": {
+                        "x": 104.4,
+                        "y": 116.7
+                    },
+                    "uuid": "5c5bf9e0-cbbc-43bb-8a28-f0fdb5a02b50"
+                },
+                {
+                    "description": "F.Silkscreen 上的 線段 D14",
+                    "pos": {
+                        "x": 105.1,
+                        "y": 116.8
+                    },
+                    "uuid": "bac5e843-f647-4e63-8493-8dbb643ac92b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 線段 D9",
+                    "pos": {
+                        "x": 79.3,
+                        "y": 116.8
+                    },
+                    "uuid": "427ef233-a3c7-420a-9f57-fb377f3e290d"
+                },
+                {
+                    "description": "J5 的參考欄位",
+                    "pos": {
+                        "x": 78.6,
+                        "y": 116.7
+                    },
+                    "uuid": "a4d9728e-f526-42f2-8f50-327cb86d79d5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "D10 的參考欄位",
+                    "pos": {
+                        "x": 85.6,
+                        "y": 114.9
+                    },
+                    "uuid": "0cb1eb85-3704-4937-ad3f-3a55fd97793a"
+                },
+                {
+                    "description": "F.Silkscreen 上的 線段 C40",
+                    "pos": {
+                        "x": 86.25942,
+                        "y": 115.109999
+                    },
+                    "uuid": "1062713f-1c26-4ac9-a61c-0e0004924836"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "J6 的參考欄位",
+                    "pos": {
+                        "x": 87.6,
+                        "y": 116.7
+                    },
+                    "uuid": "22020d23-4bd2-4c2e-8d1e-090d5eb2024f"
+                },
+                {
+                    "description": "F.Silkscreen 上的 線段 D11",
+                    "pos": {
+                        "x": 87.74,
+                        "y": 115.6
+                    },
+                    "uuid": "d0637979-cd6d-4f00-8477-c10dd33f8570"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "J6 的參考欄位",
+                    "pos": {
+                        "x": 87.6,
+                        "y": 116.7
+                    },
+                    "uuid": "22020d23-4bd2-4c2e-8d1e-090d5eb2024f"
+                },
+                {
+                    "description": "F.Silkscreen 上的 線段 D11",
+                    "pos": {
+                        "x": 89.7,
+                        "y": 116.8
+                    },
+                    "uuid": "b87ac4a0-e2b1-414d-842f-e76a505ea965"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 線段 R48",
+                    "pos": {
+                        "x": 69.662742,
+                        "y": 115.122499
+                    },
+                    "uuid": "89ad9cfa-d484-4222-b5d3-0cc7fe9b957f"
+                },
+                {
+                    "description": "D8 的參考欄位",
+                    "pos": {
+                        "x": 69.4,
+                        "y": 114.9
+                    },
+                    "uuid": "c7578662-d6c9-4201-966e-af229052f8df"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "J4 的參考欄位",
+                    "pos": {
+                        "x": 67.5,
+                        "y": 116.7
+                    },
+                    "uuid": "b1bc9c50-1987-4877-bdf4-4f4159a0e9bc"
+                },
+                {
+                    "description": "F.Silkscreen 上的 線段 D8",
+                    "pos": {
+                        "x": 68.14,
+                        "y": 115.6
+                    },
+                    "uuid": "c07ff640-7c7e-43d2-8d9e-f07be0492999"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 線段 D8",
+                    "pos": {
+                        "x": 70.1,
+                        "y": 116.8
+                    },
+                    "uuid": "87237224-67c9-498e-a5bd-8e78973fc280"
+                },
+                {
+                    "description": "J4 的參考欄位",
+                    "pos": {
+                        "x": 67.5,
+                        "y": 116.7
+                    },
+                    "uuid": "b1bc9c50-1987-4877-bdf4-4f4159a0e9bc"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 線段 R26",
+                    "pos": {
+                        "x": 66.362742,
+                        "y": 115.122499
+                    },
+                    "uuid": "2bd568f8-dcbe-4fa3-8f58-77272f1c8846"
+                },
+                {
+                    "description": "D7 的參考欄位",
+                    "pos": {
+                        "x": 66.0,
+                        "y": 114.9
+                    },
+                    "uuid": "d4b06627-5f25-4185-9e0e-50fc43947da8"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 線段 C13",
+                    "pos": {
+                        "x": 77.288748,
+                        "y": 84.61
+                    },
+                    "uuid": "7a991d97-6540-4052-845d-8cb2cd8ba893"
+                },
+                {
+                    "description": "C14 的參考欄位",
+                    "pos": {
+                        "x": 78.0,
+                        "y": 84.25
+                    },
+                    "uuid": "959268c9-2beb-4209-8c67-b5aec477ff4d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "C13 的參考欄位",
+                    "pos": {
+                        "x": 78.0,
+                        "y": 81.85
+                    },
+                    "uuid": "012ff13b-5cb2-44c5-847c-ddc84536fb87"
+                },
+                {
+                    "description": "F.Silkscreen 上的 線段 C15",
+                    "pos": {
+                        "x": 78.30942,
+                        "y": 82.06
+                    },
+                    "uuid": "1f100d92-0b60-494a-a46c-dcbb7e265979"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "C17 的參考欄位",
+                    "pos": {
+                        "x": 67.3,
+                        "y": 73.0
+                    },
+                    "uuid": "67e65599-1d1f-48fa-bdc7-9d2d2b619e1c"
+                },
+                {
+                    "description": "F.Silkscreen 上的 線段 C18",
+                    "pos": {
+                        "x": 67.56,
+                        "y": 73.711252
+                    },
+                    "uuid": "6b912459-1831-4f52-9ba9-5aa6f21b7483"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "U8 的參考欄位",
+                    "pos": {
+                        "x": 91.6,
+                        "y": 102.2
+                    },
+                    "uuid": "34400201-c991-4add-ad84-fbed9314da2f"
+                },
+                {
+                    "description": "F.Silkscreen 上的 線段 C23",
+                    "pos": {
+                        "x": 91.45942,
+                        "y": 101.71
+                    },
+                    "uuid": "71e78c79-eaab-4824-b166-449ede458d22"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "C18 的參考欄位",
+                    "pos": {
+                        "x": 63.9,
+                        "y": 73.0
+                    },
+                    "uuid": "aa9a06c1-15da-4014-8a4c-b44ac0925074"
+                },
+                {
+                    "description": "F.Silkscreen 上的 線段 C19",
+                    "pos": {
+                        "x": 64.16,
+                        "y": 73.711252
+                    },
+                    "uuid": "f209ba23-329a-4603-a3b6-ed09a487775e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "C6 的參考欄位",
+                    "pos": {
+                        "x": 105.0,
+                        "y": 81.85
+                    },
+                    "uuid": "3f7cea4f-9746-4059-8df5-3cddf0be1982"
+                },
+                {
+                    "description": "1 上 [VBAT_PROT] 的焊盤 C8 F.Cu",
+                    "pos": {
+                        "x": 104.675,
+                        "y": 81.55
+                    },
+                    "uuid": "03a52639-04f2-469f-a959-99e35c2647c2"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "C10 的參考欄位",
+                    "pos": {
+                        "x": 94.3,
+                        "y": 73.0
+                    },
+                    "uuid": "75de330f-6f27-48a3-93f5-2ab12291817c"
+                },
+                {
+                    "description": "1 上 [5V_LOGIC] 的焊盤 C11 F.Cu",
+                    "pos": {
+                        "x": 93.2,
+                        "y": 74.475
+                    },
+                    "uuid": "9ca094cd-fde9-433f-bfcd-4c613b9c0074"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "C10 的參考欄位",
+                    "pos": {
+                        "x": 94.3,
+                        "y": 73.0
+                    },
+                    "uuid": "75de330f-6f27-48a3-93f5-2ab12291817c"
+                },
+                {
+                    "description": "2 上 [GND] 的焊盤 C11 F.Cu",
+                    "pos": {
+                        "x": 93.2,
+                        "y": 71.525
+                    },
+                    "uuid": "0ac77e21-d71c-41a7-9b14-3e22c03e372a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "J9 的參考欄位",
+                    "pos": {
+                        "x": 96.0,
+                        "y": 116.7
+                    },
+                    "uuid": "2fa34a4e-941c-4e3a-a759-56acdc4ba761"
+                },
+                {
+                    "description": "2 上 [GND] 的焊盤 D13 F.Cu",
+                    "pos": {
+                        "x": 96.7,
+                        "y": 116.2
+                    },
+                    "uuid": "a40b8ce6-389b-4692-a9ad-5f26d9be15f0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "J10 的參考欄位",
+                    "pos": {
+                        "x": 104.4,
+                        "y": 116.7
+                    },
+                    "uuid": "5c5bf9e0-cbbc-43bb-8a28-f0fdb5a02b50"
+                },
+                {
+                    "description": "1 上 [/LIM_CLOSE_IN] 的焊盤 D14 F.Cu",
+                    "pos": {
+                        "x": 103.7,
+                        "y": 116.2
+                    },
+                    "uuid": "ab096cf2-ec34-49f4-9e8a-984a6869ac32"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "J10 的參考欄位",
+                    "pos": {
+                        "x": 104.4,
+                        "y": 116.7
+                    },
+                    "uuid": "5c5bf9e0-cbbc-43bb-8a28-f0fdb5a02b50"
+                },
+                {
+                    "description": "2 上 [GND] 的焊盤 D14 F.Cu",
+                    "pos": {
+                        "x": 105.1,
+                        "y": 116.2
+                    },
+                    "uuid": "a5b56de9-9e18-4e08-af4d-bbe8595bf191"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "J5 的參考欄位",
+                    "pos": {
+                        "x": 78.6,
+                        "y": 116.7
+                    },
+                    "uuid": "a4d9728e-f526-42f2-8f50-327cb86d79d5"
+                },
+                {
+                    "description": "2 上 [GND] 的焊盤 D9 F.Cu",
+                    "pos": {
+                        "x": 79.3,
+                        "y": 116.2
+                    },
+                    "uuid": "6aa86e81-ae1e-42e6-b9bf-559f8e5d587c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "D9 的參考欄位",
+                    "pos": {
+                        "x": 78.6,
+                        "y": 114.9
+                    },
+                    "uuid": "cfaf6db1-2906-48d6-8fd5-970231eeddd6"
+                },
+                {
+                    "description": "1 上 [+3V3] 的焊盤 R50 F.Cu",
+                    "pos": {
+                        "x": 78.975,
+                        "y": 114.599999
+                    },
+                    "uuid": "e360240a-7946-49d5-8fee-7a0eb99666be"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "D10 的參考欄位",
+                    "pos": {
+                        "x": 85.6,
+                        "y": 114.9
+                    },
+                    "uuid": "0cb1eb85-3704-4937-ad3f-3a55fd97793a"
+                },
+                {
+                    "description": "1 上 [/LIM_CLOSE] 的焊盤 C40 F.Cu",
+                    "pos": {
+                        "x": 85.625,
+                        "y": 114.599999
+                    },
+                    "uuid": "5a9f210c-acf8-468a-a8a2-458b41b0dfb9"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "J6 的參考欄位",
+                    "pos": {
+                        "x": 87.6,
+                        "y": 116.7
+                    },
+                    "uuid": "22020d23-4bd2-4c2e-8d1e-090d5eb2024f"
+                },
+                {
+                    "description": "1 上 [/ARM_IN] 的焊盤 D11 F.Cu",
+                    "pos": {
+                        "x": 88.3,
+                        "y": 116.2
+                    },
+                    "uuid": "4202bd42-b2d5-4479-9372-0f2a087df12c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "J7 的參考欄位",
+                    "pos": {
+                        "x": 67.38,
+                        "y": 100.0
+                    },
+                    "uuid": "cb97c4d3-9eaf-4cd9-90e9-ee9285ed4360"
+                },
+                {
+                    "description": "2 上 [GND] 的焊盤 C34 F.Cu",
+                    "pos": {
+                        "x": 67.725,
+                        "y": 101.0
+                    },
+                    "uuid": "d109e48b-2ccb-4657-8d74-f9bea4657bcd"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "D8 的參考欄位",
+                    "pos": {
+                        "x": 69.4,
+                        "y": 114.9
+                    },
+                    "uuid": "c7578662-d6c9-4201-966e-af229052f8df"
+                },
+                {
+                    "description": "1 上 [+3V3] 的焊盤 R48 F.Cu",
+                    "pos": {
+                        "x": 69.075,
+                        "y": 114.599999
+                    },
+                    "uuid": "6a7202fe-dd4c-448e-a131-05c85cfe9ed7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "D7 的參考欄位",
+                    "pos": {
+                        "x": 66.0,
+                        "y": 114.9
+                    },
+                    "uuid": "d4b06627-5f25-4185-9e0e-50fc43947da8"
+                },
+                {
+                    "description": "1 上 [Net-(C25-Pad1)] 的焊盤 R26 F.Cu",
+                    "pos": {
+                        "x": 65.775,
+                        "y": 114.599999
+                    },
+                    "uuid": "f83b3347-e0e9-457a-bb30-e2ba51ad1f5b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "C14 的參考欄位",
+                    "pos": {
+                        "x": 78.0,
+                        "y": 84.25
+                    },
+                    "uuid": "959268c9-2beb-4209-8c67-b5aec477ff4d"
+                },
+                {
+                    "description": "1 上 [VBAT_PROT] 的焊盤 C13 F.Cu",
+                    "pos": {
+                        "x": 76.525,
+                        "y": 83.7
+                    },
+                    "uuid": "88ba1e45-2aed-47ee-a24b-2fb4d176c417"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "C14 的參考欄位",
+                    "pos": {
+                        "x": 78.0,
+                        "y": 84.25
+                    },
+                    "uuid": "959268c9-2beb-4209-8c67-b5aec477ff4d"
+                },
+                {
+                    "description": "2 上 [GND] 的焊盤 C13 F.Cu",
+                    "pos": {
+                        "x": 79.475,
+                        "y": 83.7
+                    },
+                    "uuid": "64ee031f-65f0-4262-a551-c9c5519ecfda"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "C13 的參考欄位",
+                    "pos": {
+                        "x": 78.0,
+                        "y": 81.85
+                    },
+                    "uuid": "012ff13b-5cb2-44c5-847c-ddc84536fb87"
+                },
+                {
+                    "description": "1 上 [VBAT_PROT] 的焊盤 C15 F.Cu",
+                    "pos": {
+                        "x": 77.675,
+                        "y": 81.55
+                    },
+                    "uuid": "00e7956f-6a8c-4d6a-b2cf-af0804047673"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "C13 的參考欄位",
+                    "pos": {
+                        "x": 78.0,
+                        "y": 81.85
+                    },
+                    "uuid": "012ff13b-5cb2-44c5-847c-ddc84536fb87"
+                },
+                {
+                    "description": "2 上 [GND] 的焊盤 C15 F.Cu",
+                    "pos": {
+                        "x": 79.225,
+                        "y": 81.55
+                    },
+                    "uuid": "e54934f5-7735-4e77-80b5-3acdd8a31aef"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "C17 的參考欄位",
+                    "pos": {
+                        "x": 67.3,
+                        "y": 73.0
+                    },
+                    "uuid": "67e65599-1d1f-48fa-bdc7-9d2d2b619e1c"
+                },
+                {
+                    "description": "1 上 [V_ACT] 的焊盤 C18 F.Cu",
+                    "pos": {
+                        "x": 66.2,
+                        "y": 74.475
+                    },
+                    "uuid": "c5f7068a-d442-40cf-a321-704f5a064fb6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "C17 的參考欄位",
+                    "pos": {
+                        "x": 67.3,
+                        "y": 73.0
+                    },
+                    "uuid": "67e65599-1d1f-48fa-bdc7-9d2d2b619e1c"
+                },
+                {
+                    "description": "2 上 [GND] 的焊盤 C18 F.Cu",
+                    "pos": {
+                        "x": 66.2,
+                        "y": 71.525
+                    },
+                    "uuid": "1f9c75f7-3d71-4b51-9e6a-8170b2c47c61"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "C18 的參考欄位",
+                    "pos": {
+                        "x": 63.9,
+                        "y": 73.0
+                    },
+                    "uuid": "aa9a06c1-15da-4014-8a4c-b44ac0925074"
+                },
+                {
+                    "description": "1 上 [V_ACT] 的焊盤 C19 F.Cu",
+                    "pos": {
+                        "x": 62.8,
+                        "y": 74.475
+                    },
+                    "uuid": "a308689c-6d91-4c78-a1c2-ea6b5ea6fe97"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "C18 的參考欄位",
+                    "pos": {
+                        "x": 63.9,
+                        "y": 73.0
+                    },
+                    "uuid": "aa9a06c1-15da-4014-8a4c-b44ac0925074"
+                },
+                {
+                    "description": "2 上 [GND] 的焊盤 C19 F.Cu",
+                    "pos": {
+                        "x": 62.8,
+                        "y": 71.525
+                    },
+                    "uuid": "9bd744d4-c4d7-4c3a-ae9b-dba852020cdb"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "B.Silkscreen 上的 圓形 TP4",
+                    "pos": {
+                        "x": 90.0,
+                        "y": 83.0
+                    },
+                    "uuid": "6ca7293c-162f-4cf3-99f4-7809de7699ae"
+                },
+                {
+                    "description": "TP14 的參考欄位",
+                    "pos": {
+                        "x": 91.5,
+                        "y": 84.352
+                    },
+                    "uuid": "dbb67e09-fe5d-4155-b767-dda609f9d8b8"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        }
+    ]
+}

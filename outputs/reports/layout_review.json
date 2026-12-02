@@ -1,0 +1,222 @@
+{
+  "buck1_5V": {
+    "cin_to_VIN_mm": {
+      "C6": 3.58,
+      "C7": 5.74,
+      "C8": 2.61
+    },
+    "cin_gnd_to_IC_gnd_mm": {
+      "C6": 4.36,
+      "C7": 7.5,
+      "C8": 4.98
+    },
+    "sw_net": "SW1",
+    "sw_track_length_mm": 8.26,
+    "sw_layers": [
+      "F.Cu"
+    ],
+    "sw_vias": 0,
+    "sw_neighbours_within_1mm": {
+      "VBAT_PROT": 0.45
+    },
+    "fb_net": "Net-(U2-FB)",
+    "fb_length_mm": 9.76,
+    "fb_vias": 0,
+    "fb_min_dist_to_sw_mm": 2.09,
+    "cb_length_mm": 2.4,
+    "bottom_tracks_under_buck_mm": {
+      "/MOT_IPROPI_ADC": 30.6,
+      "5V_LOGIC": 28.6,
+      "/MOT_PH": 22.5,
+      "/ARM": 22.3,
+      "/VACT_SENSE": 21.5,
+      "VBAT_PROT": 20.2,
+      "V_ACT": 19.0,
+      "/MOT_EN_REQ": 17.9,
+      "Net-(R19-Pad2)": 9.4,
+      "/FC_UART_RX_ESP": 7.0,
+      "Net-(U2-EN)": 3.3,
+      "/ENC_B": 0.5
+    }
+  },
+  "buck2_12V": {
+    "cin_to_VIN_mm": {
+      "C13": 3.72,
+      "C14": 5.83,
+      "C15": 2.55
+    },
+    "cin_gnd_to_IC_gnd_mm": {
+      "C13": 4.56,
+      "C14": 6.31,
+      "C15": 4.8
+    },
+    "sw_net": "SW2",
+    "sw_track_length_mm": 9.26,
+    "sw_layers": [
+      "F.Cu"
+    ],
+    "sw_vias": 0,
+    "sw_neighbours_within_1mm": {
+      "VBAT_PROT": 0.45,
+      "/ARM": 0.97
+    },
+    "fb_net": "Net-(U4-FB)",
+    "fb_length_mm": 9.37,
+    "fb_vias": 0,
+    "fb_min_dist_to_sw_mm": 2.09,
+    "cb_length_mm": 2.4,
+    "bottom_tracks_under_buck_mm": {
+      "/ENC_B": 26.6,
+      "/ENC_A": 23.2,
+      "Net-(R19-Pad2)": 22.7,
+      "/MOT_EN": 18.8,
+      "VBAT_PROT": 17.3,
+      "V_ACT": 13.3,
+      "/ARM": 9.2,
+      "/V_SERVO": 2.1
+    }
+  },
+  "motor": {
+    "MOT_OUT1": {
+      "width_min_max": [
+        0.375,
+        0.5
+      ],
+      "length_mm": 18.6,
+      "vias": 2
+    },
+    "MOT_OUT2": {
+      "width_min_max": [
+        0.5,
+        0.5
+      ],
+      "length_mm": 17.48,
+      "vias": 1
+    },
+    "VM": {
+      "width_min_max": [
+        0.5,
+        0.5
+      ],
+      "length_mm": 35.6,
+      "vias": 4
+    },
+    "C34_to_VM_pin_mm": 3.08,
+    "C35_to_VM_pin_mm": 3.78,
+    "bottom_tracks_under_driver_mm": {
+      "/MOT_EN": 28.8,
+      "Net-(R19-Pad2)": 27.6,
+      "/ENC_B": 27.4,
+      "/ENC_A": 26.5,
+      "Net-(J7-Pin_2)": 16.1,
+      "/MOT_OUT2": 11.6,
+      "/MOT_OUT1": 9.8,
+      "VM": 8.0,
+      "/MOT_PH": 7.8,
+      "Net-(J7-Pin_4)": 6.8,
+      "/V_SERVO": 5.6,
+      "Net-(U10-VREF)": 3.3,
+      "/MOT_nFAULT": 2.9,
+      "Net-(U10-CPH)": 2.2,
+      "Net-(U10-IMODE)": 0.6
+    }
+  },
+  "analog_min_dist_to_sw": {
+    "MOT_IPROPI_ADC": {
+      "SW1": 11.27,
+      "SW2": 18.929,
+      "MOT_OUT1": 7.297,
+      "MOT_OUT2": 18.854
+    },
+    "VBAT_SENSE": {
+      "SW1": 8.627,
+      "SW2": 27.368,
+      "MOT_OUT1": 34.124,
+      "MOT_OUT2": 44.073
+    },
+    "VACT_SENSE": {
+      "SW1": 6.79,
+      "SW2": 5.555,
+      "MOT_OUT1": 7.5,
+      "MOT_OUT2": 8.172
+    }
+  },
+  "power_widths": {
+    "VBAT_RAW": {
+      "width_min_max": [
+        0.5,
+        0.5
+      ],
+      "length_mm": 5.04,
+      "vias": 0
+    },
+    "VBAT_FUSED": {
+      "width_min_max": [
+        0.25,
+        0.5
+      ],
+      "length_mm": 45.08,
+      "vias": 3
+    },
+    "VBAT_PROT": {
+      "width_min_max": [
+        0.25,
+        0.5
+      ],
+      "length_mm": 135.94,
+      "vias": 4
+    },
+    "V_ACT": {
+      "width_min_max": [
+        0.5,
+        0.5
+      ],
+      "length_mm": 94.83,
+      "vias": 2
+    },
+    "V_SERVO": {
+      "width_min_max": [
+        0.5,
+        0.5
+      ],
+      "length_mm": 58.35,
+      "vias": 3
+    },
+    "5V_LOGIC": {
+      "width_min_max": [
+        0.4,
+        0.4
+      ],
+      "length_mm": 62.09,
+      "vias": 4
+    },
+    "5V_DEVKIT": {
+      "width_min_max": [
+        0.4,
+        0.4
+      ],
+      "length_mm": 42.92,
+      "vias": 1
+    },
+    "+3V3": {
+      "width_min_max": [
+        0.4,
+        0.4
+      ],
+      "length_mm": 163.8,
+      "vias": 7
+    }
+  },
+  "bottom_layer_signal_length_mm": 1257.0,
+  "top_layer_signal_length_mm": 1375.5,
+  "via_count": 192,
+  "gnd_vias": 79,
+  "gnd_zone_islands": {
+    "GND_TOP": {
+      "filled_outlines": 54
+    },
+    "GND_BOT": {
+      "filled_outlines": 20
+    }
+  }
+}

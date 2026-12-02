@@ -1,0 +1,1728 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-02T16:33:45",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [],
+    "source": "UAV_Actuator.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "區域「GND_BOT」[GND] 在 B.Cu 上，優先權 0",
+                    "pos": {
+                        "x": 60.3,
+                        "y": 50.3
+                    },
+                    "uuid": "2f2b2803-984e-49e1-a58b-bdb0c3420326"
+                },
+                {
+                    "description": "區域「GND_TOP」[GND] 在 F.Cu 上，優先權 0",
+                    "pos": {
+                        "x": 60.3,
+                        "y": 50.3
+                    },
+                    "uuid": "c029384f-adfc-4d07-81f4-b03694403f5b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "貫孔 [GND] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 88.1293,
+                        "y": 92.9186
+                    },
+                    "uuid": "5ef64d54-0707-441e-9920-e61b4f030922"
+                },
+                {
+                    "description": "區域「GND_BOT」[GND] 在 B.Cu 上，優先權 0",
+                    "pos": {
+                        "x": 60.3,
+                        "y": 50.3
+                    },
+                    "uuid": "2f2b2803-984e-49e1-a58b-bdb0c3420326"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "區域「GND_TOP」[GND] 在 F.Cu 上，優先權 0",
+                    "pos": {
+                        "x": 60.3,
+                        "y": 50.3
+                    },
+                    "uuid": "c029384f-adfc-4d07-81f4-b03694403f5b"
+                },
+                {
+                    "description": "區域「GND_TOP」[GND] 在 F.Cu 上，優先權 0",
+                    "pos": {
+                        "x": 60.3,
+                        "y": 50.3
+                    },
+                    "uuid": "c029384f-adfc-4d07-81f4-b03694403f5b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "區域「buck2_12V_V_ACT」[V_ACT] 在 F.Cu 上，優先權 2",
+                    "pos": {
+                        "x": 71.4,
+                        "y": 80.9
+                    },
+                    "uuid": "5b79217d-ad3c-4bf9-9194-ff8ea6ac94e9"
+                },
+                {
+                    "description": "區域「buck2_12V_V_ACT」[V_ACT] 在 F.Cu 上，優先權 2",
+                    "pos": {
+                        "x": 71.4,
+                        "y": 80.9
+                    },
+                    "uuid": "5b79217d-ad3c-4bf9-9194-ff8ea6ac94e9"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Items not allowed",
+            "items": [
+                {
+                    "description": "走線 [VBAT_PROT] (B.Cu), 長度: 1.3412 mm",
+                    "pos": {
+                        "x": 67.9074,
+                        "y": 89.6196
+                    },
+                    "uuid": "21f13ca1-83d6-4a0a-9806-551eebc1f285"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed",
+            "items": [
+                {
+                    "description": "走線 [VBAT_PROT] (B.Cu), 長度: 10.5752 mm",
+                    "pos": {
+                        "x": 66.959,
+                        "y": 88.6712
+                    },
+                    "uuid": "83f8eb82-e86f-4729-9218-fdbec016b29a"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.2500 mm; 實際 0.2215 mm)",
+            "items": [
+                {
+                    "description": "走線 [+3V3] (B.Cu), 長度: 0.0288 mm",
+                    "pos": {
+                        "x": 79.575,
+                        "y": 109.6585
+                    },
+                    "uuid": "4b431a2f-87a9-47af-b1c2-044ec5585fd2"
+                },
+                {
+                    "description": "走線 [/V_SERVO] (B.Cu), 長度: 0.9243 mm",
+                    "pos": {
+                        "x": 79.7753,
+                        "y": 110.53
+                    },
+                    "uuid": "c4c52e4a-eff1-4547-97ca-2f30f000fd00"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.2500 mm; 實際 0.2215 mm)",
+            "items": [
+                {
+                    "description": "走線 [+3V3] (B.Cu), 長度: 0.5893 mm",
+                    "pos": {
+                        "x": 79.575,
+                        "y": 109.6585
+                    },
+                    "uuid": "177d81be-9398-4d63-8fc0-d31e62ae490f"
+                },
+                {
+                    "description": "走線 [/V_SERVO] (B.Cu), 長度: 0.9243 mm",
+                    "pos": {
+                        "x": 79.7753,
+                        "y": 110.53
+                    },
+                    "uuid": "c4c52e4a-eff1-4547-97ca-2f30f000fd00"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.2500 mm; 實際 0.2215 mm)",
+            "items": [
+                {
+                    "description": "走線 [+3V3] (B.Cu), 長度: 7.6585 mm",
+                    "pos": {
+                        "x": 79.575,
+                        "y": 109.6585
+                    },
+                    "uuid": "2b342fe8-9833-4127-a5fe-51177b1ec3ed"
+                },
+                {
+                    "description": "走線 [/V_SERVO] (B.Cu), 長度: 0.9243 mm",
+                    "pos": {
+                        "x": 79.7753,
+                        "y": 110.53
+                    },
+                    "uuid": "c4c52e4a-eff1-4547-97ca-2f30f000fd00"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "封裝 TP7",
+                    "pos": {
+                        "x": 69.0,
+                        "y": 93.6
+                    },
+                    "uuid": "15197773-1d39-4485-9de6-7395d66bb04c"
+                },
+                {
+                    "description": "封裝 TP19",
+                    "pos": {
+                        "x": 71.0,
+                        "y": 95.0
+                    },
+                    "uuid": "9eea2811-ce31-4306-8e98-21cb21e28071"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "封裝 TP7",
+                    "pos": {
+                        "x": 69.0,
+                        "y": 93.6
+                    },
+                    "uuid": "15197773-1d39-4485-9de6-7395d66bb04c"
+                },
+                {
+                    "description": "封裝 TP18",
+                    "pos": {
+                        "x": 68.0,
+                        "y": 95.0
+                    },
+                    "uuid": "f868a0e6-68ea-4daa-b97e-5d520e228b74"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "走線寬度 (規則 'HighCurrent minimum width' 最小寬度 0.3000 mm; 實際 0.2500 mm)",
+            "items": [
+                {
+                    "description": "走線 [VBAT_PROT] (F.Cu), 長度: 0.1616 mm",
+                    "pos": {
+                        "x": 97.6018,
+                        "y": 55.3357
+                    },
+                    "uuid": "1155a74d-489c-457b-8eb2-ef9a5c8fc178"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "走線寬度 (規則 'HighCurrent minimum width' 最小寬度 0.3000 mm; 實際 0.2500 mm)",
+            "items": [
+                {
+                    "description": "走線 [VBAT_PROT] (F.Cu), 長度: 0.0125 mm",
+                    "pos": {
+                        "x": 97.4875,
+                        "y": 54.15
+                    },
+                    "uuid": "1bdecade-ca2e-491b-ae1e-486dfce4516e"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "走線寬度 (規則 'HighCurrent minimum width' 最小寬度 0.3000 mm; 實際 0.2500 mm)",
+            "items": [
+                {
+                    "description": "走線 [VBAT_PROT] (F.Cu), 長度: 0.1143 mm",
+                    "pos": {
+                        "x": 97.4875,
+                        "y": 54.8
+                    },
+                    "uuid": "1d77b963-35a8-4604-9d3c-0789e9336934"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "走線寬度 (規則 'HighCurrent minimum width' 最小寬度 0.3000 mm; 實際 0.2500 mm)",
+            "items": [
+                {
+                    "description": "走線 [VBAT_PROT] (F.Cu), 長度: 0.1616 mm",
+                    "pos": {
+                        "x": 97.6018,
+                        "y": 54.2643
+                    },
+                    "uuid": "25db9926-8cba-4855-93da-74b233019909"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "走線寬度 (規則 'HighCurrent minimum width' 最小寬度 0.3000 mm; 實際 0.2500 mm)",
+            "items": [
+                {
+                    "description": "走線 [VBAT_PROT] (F.Cu), 長度: 0.8594 mm",
+                    "pos": {
+                        "x": 98.0952,
+                        "y": 56.0577
+                    },
+                    "uuid": "4bc410ed-5abb-4a87-a578-66bc637f3800"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "走線寬度 (規則 'HighCurrent minimum width' 最小寬度 0.3000 mm; 實際 0.2500 mm)",
+            "items": [
+                {
+                    "description": "走線 [VBAT_PROT] (F.Cu), 長度: 0.1440 mm",
+                    "pos": {
+                        "x": 97.5,
+                        "y": 54.15
+                    },
+                    "uuid": "591aea46-22c4-4a11-a931-8021c76b56e8"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "走線寬度 (規則 'HighCurrent minimum width' 最小寬度 0.3000 mm; 實際 0.2500 mm)",
+            "items": [
+                {
+                    "description": "走線 [/VBAT_FUSED] (F.Cu), 長度: 0.1118 mm",
+                    "pos": {
+                        "x": 90.56,
+                        "y": 55.13
+                    },
+                    "uuid": "ad31980a-d02d-417d-8e96-dc1f500624d1"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "走線寬度 (規則 'Motor output minimum width' 最小寬度 0.4000 mm; 實際 0.3998 mm)",
+            "items": [
+                {
+                    "description": "走線 [/MOT_OUT1] (F.Cu), 長度: 1.1971 mm",
+                    "pos": {
+                        "x": 76.8625,
+                        "y": 98.5279
+                    },
+                    "uuid": "d9a65dbc-1d3f-40a1-8bce-a4fcf7c4840d"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "走線寬度 (規則 'Motor output minimum width' 最小寬度 0.4000 mm; 實際 0.3750 mm)",
+            "items": [
+                {
+                    "description": "走線 [/MOT_OUT2] (F.Cu), 長度: 0.9476 mm",
+                    "pos": {
+                        "x": 71.1375,
+                        "y": 100.375
+                    },
+                    "uuid": "0676a5c2-1889-47fb-a7b8-71c12005825a"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "走線寬度 (規則 'Motor output minimum width' 最小寬度 0.4000 mm; 實際 0.3998 mm)",
+            "items": [
+                {
+                    "description": "走線 [/MOT_OUT2] (F.Cu), 長度: 0.5948 mm",
+                    "pos": {
+                        "x": 69.9322,
+                        "y": 99.5225
+                    },
+                    "uuid": "59c683ac-e426-48e0-a121-c240ebf05aa4"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "走線寬度 (規則 'Motor output minimum width' 最小寬度 0.4000 mm; 實際 0.3998 mm)",
+            "items": [
+                {
+                    "description": "走線 [/MOT_OUT2] (F.Cu), 長度: 0.3644 mm",
+                    "pos": {
+                        "x": 69.9322,
+                        "y": 100.1173
+                    },
+                    "uuid": "8e9e91df-0f47-4b35-ae55-5afd8c81a34e"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "走線寬度 (規則 'Motor output minimum width' 最小寬度 0.4000 mm; 實際 0.3998 mm)",
+            "items": [
+                {
+                    "description": "走線 [/MOT_OUT2] (F.Cu), 長度: 0.1759 mm",
+                    "pos": {
+                        "x": 69.80785,
+                        "y": 99.39815
+                    },
+                    "uuid": "8f48b694-45b7-4d0a-8d26-d3ef7209c5e4"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "貫孔 [GND] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 88.1293,
+                        "y": 92.9186
+                    },
+                    "uuid": "5ef64d54-0707-441e-9920-e61b4f030922"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "走線 [V_ACT] (F.Cu), 長度: 0.0707 mm",
+                    "pos": {
+                        "x": 73.725,
+                        "y": 88.8
+                    },
+                    "uuid": "f6028aa1-732a-4c66-bc53-88c1d8836ae2"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Edge.Cuts 上的 矩形",
+                    "pos": {
+                        "x": 60.0,
+                        "y": 50.0
+                    },
+                    "uuid": "6ace1565-582f-4bc2-a864-c99157350eaa"
+                },
+                {
+                    "description": "封裝 J2 (J1),",
+                    "pos": {
+                        "x": 117.0,
+                        "y": 49.6
+                    },
+                    "uuid": "62e947f6-ded9-4af5-8cc7-f9ce52a1b88f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Edge.Cuts 上的 矩形",
+                    "pos": {
+                        "x": 60.0,
+                        "y": 50.0
+                    },
+                    "uuid": "6ace1565-582f-4bc2-a864-c99157350eaa"
+                },
+                {
+                    "description": "封裝 J2 (J3),",
+                    "pos": {
+                        "x": 139.86,
+                        "y": 49.6
+                    },
+                    "uuid": "a0ae0581-f88f-4a34-b16e-62fe99cc5bdd"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Edge.Cuts 上的 矩形",
+                    "pos": {
+                        "x": 60.0,
+                        "y": 50.0
+                    },
+                    "uuid": "6ace1565-582f-4bc2-a864-c99157350eaa"
+                },
+                {
+                    "description": "J1 的參考欄位",
+                    "pos": {
+                        "x": 60.0,
+                        "y": 58.4
+                    },
+                    "uuid": "387ef026-392f-4fa5-bff8-de0135bf8cb9"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 線段 C40",
+                    "pos": {
+                        "x": 86.25942,
+                        "y": 115.109999
+                    },
+                    "uuid": "449ef868-6247-4bb4-a914-74e19d0c190d"
+                },
+                {
+                    "description": "D10 的參考欄位",
+                    "pos": {
+                        "x": 85.6,
+                        "y": 114.9
+                    },
+                    "uuid": "ad06d322-17cd-4bee-8189-987eb66e0ca1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "J6 的參考欄位",
+                    "pos": {
+                        "x": 87.6,
+                        "y": 116.7
+                    },
+                    "uuid": "04a2a5f5-2908-4605-b3c2-8a4fbb628c39"
+                },
+                {
+                    "description": "F.Silkscreen 上的 線段 D11",
+                    "pos": {
+                        "x": 87.74,
+                        "y": 115.6
+                    },
+                    "uuid": "490ed40e-3895-47cf-82f9-e469c3ef7e69"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "J6 的參考欄位",
+                    "pos": {
+                        "x": 87.6,
+                        "y": 116.7
+                    },
+                    "uuid": "04a2a5f5-2908-4605-b3c2-8a4fbb628c39"
+                },
+                {
+                    "description": "F.Silkscreen 上的 線段 D11",
+                    "pos": {
+                        "x": 89.7,
+                        "y": 116.8
+                    },
+                    "uuid": "d6d35633-6277-4416-a6a4-7655a03f6fb4"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 線段 C24",
+                    "pos": {
+                        "x": 97.05942,
+                        "y": 101.71
+                    },
+                    "uuid": "78251cc1-a21c-47ad-85cf-b6748ba3b1a0"
+                },
+                {
+                    "description": "U9 的參考欄位",
+                    "pos": {
+                        "x": 97.2,
+                        "y": 102.2
+                    },
+                    "uuid": "d4dfa492-0b0e-4ead-b19d-2ebe0dd7ce50"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "U8 的參考欄位",
+                    "pos": {
+                        "x": 91.6,
+                        "y": 102.2
+                    },
+                    "uuid": "b19d433b-a653-4330-b118-7a400b574615"
+                },
+                {
+                    "description": "F.Silkscreen 上的 線段 C23",
+                    "pos": {
+                        "x": 91.45942,
+                        "y": 101.71
+                    },
+                    "uuid": "d2c400ed-a676-4050-9716-a31fc145fad0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "J10 的參考欄位",
+                    "pos": {
+                        "x": 104.4,
+                        "y": 116.7
+                    },
+                    "uuid": "3ddee528-8570-4ef9-94d8-fb831d78735e"
+                },
+                {
+                    "description": "F.Silkscreen 上的 線段 D14",
+                    "pos": {
+                        "x": 105.1,
+                        "y": 116.8
+                    },
+                    "uuid": "f7404610-e718-4357-9a1d-6431cea2aaf8"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 線段 D13",
+                    "pos": {
+                        "x": 96.7,
+                        "y": 116.8
+                    },
+                    "uuid": "51d0c586-bc61-44a8-b1ec-5599b4679c36"
+                },
+                {
+                    "description": "J9 的參考欄位",
+                    "pos": {
+                        "x": 96.0,
+                        "y": 116.7
+                    },
+                    "uuid": "d75fbfbe-d71d-483c-9cf1-4b7478bbcda6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "D7 的參考欄位",
+                    "pos": {
+                        "x": 66.0,
+                        "y": 114.9
+                    },
+                    "uuid": "403825c8-a1ff-49b3-8631-ba184b79881a"
+                },
+                {
+                    "description": "F.Silkscreen 上的 線段 R26",
+                    "pos": {
+                        "x": 66.362742,
+                        "y": 115.122499
+                    },
+                    "uuid": "bf266284-84a6-4627-8d42-7e5862909039"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 線段 D8",
+                    "pos": {
+                        "x": 68.14,
+                        "y": 115.6
+                    },
+                    "uuid": "9d51642f-f460-4c2e-a81e-99ce3c4a3eef"
+                },
+                {
+                    "description": "J4 的參考欄位",
+                    "pos": {
+                        "x": 67.5,
+                        "y": 116.7
+                    },
+                    "uuid": "a66d1a13-912f-4dbe-819a-82f5f82557df"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 線段 D8",
+                    "pos": {
+                        "x": 70.1,
+                        "y": 116.8
+                    },
+                    "uuid": "4de096db-dd91-45d5-aaa2-f7ef6ac2811d"
+                },
+                {
+                    "description": "J4 的參考欄位",
+                    "pos": {
+                        "x": 67.5,
+                        "y": 116.7
+                    },
+                    "uuid": "a66d1a13-912f-4dbe-819a-82f5f82557df"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 線段 D9",
+                    "pos": {
+                        "x": 79.3,
+                        "y": 116.8
+                    },
+                    "uuid": "9d59472b-b314-4a38-9aab-d8482560fa07"
+                },
+                {
+                    "description": "J5 的參考欄位",
+                    "pos": {
+                        "x": 78.6,
+                        "y": 116.7
+                    },
+                    "uuid": "f86590f2-c5e7-4283-9129-18e079d5c84b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 線段 R48",
+                    "pos": {
+                        "x": 69.662742,
+                        "y": 115.122499
+                    },
+                    "uuid": "c76e0e00-0aee-4a2d-95b0-5fe035daa3f7"
+                },
+                {
+                    "description": "D8 的參考欄位",
+                    "pos": {
+                        "x": 69.4,
+                        "y": 114.9
+                    },
+                    "uuid": "d36dcc82-3229-4df0-adb2-0791a982c7fd"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 線段 C6",
+                    "pos": {
+                        "x": 104.288748,
+                        "y": 84.61
+                    },
+                    "uuid": "64e593e7-0dd6-41f1-b18c-21ee0a5f70a7"
+                },
+                {
+                    "description": "C7 的參考欄位",
+                    "pos": {
+                        "x": 105.0,
+                        "y": 84.25
+                    },
+                    "uuid": "acc4a79a-525a-4e8d-9685-c2c6b1ade3fc"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "C6 的參考欄位",
+                    "pos": {
+                        "x": 105.0,
+                        "y": 81.85
+                    },
+                    "uuid": "70424723-15e0-4054-8856-9546c53d477f"
+                },
+                {
+                    "description": "F.Silkscreen 上的 線段 C8",
+                    "pos": {
+                        "x": 105.30942,
+                        "y": 82.06
+                    },
+                    "uuid": "7f17c85c-919b-4b65-98f4-f56afd5122be"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 線段 C15",
+                    "pos": {
+                        "x": 78.30942,
+                        "y": 82.06
+                    },
+                    "uuid": "3705e31e-3c33-4548-85ef-fd1232a8983c"
+                },
+                {
+                    "description": "C13 的參考欄位",
+                    "pos": {
+                        "x": 78.0,
+                        "y": 81.85
+                    },
+                    "uuid": "55cd14c8-6a41-4831-9ef0-611e8954ae1a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "C14 的參考欄位",
+                    "pos": {
+                        "x": 78.0,
+                        "y": 84.25
+                    },
+                    "uuid": "5aef8f83-8643-48af-919a-b6bd8aa64fa9"
+                },
+                {
+                    "description": "F.Silkscreen 上的 線段 C13",
+                    "pos": {
+                        "x": 77.288748,
+                        "y": 84.61
+                    },
+                    "uuid": "6d50b1c4-18f9-4d7f-8798-447fe6930259"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 線段 C18",
+                    "pos": {
+                        "x": 67.56,
+                        "y": 73.711252
+                    },
+                    "uuid": "235635d7-d11b-496e-9761-ddafae9f9ca2"
+                },
+                {
+                    "description": "C17 的參考欄位",
+                    "pos": {
+                        "x": 67.3,
+                        "y": 73.0
+                    },
+                    "uuid": "560f4575-b775-44b4-b3e5-34bdc5cce361"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 線段 C11",
+                    "pos": {
+                        "x": 94.56,
+                        "y": 73.711252
+                    },
+                    "uuid": "7d704ef7-bbf8-4f23-b415-51271a5cb052"
+                },
+                {
+                    "description": "C10 的參考欄位",
+                    "pos": {
+                        "x": 94.3,
+                        "y": 73.0
+                    },
+                    "uuid": "b7bd2fd6-7348-42db-bad5-3900cb382fa3"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 線段 J2",
+                    "pos": {
+                        "x": 114.8,
+                        "y": 51.27
+                    },
+                    "uuid": "63ce5f70-ae13-49aa-8991-c1842885b40a"
+                },
+                {
+                    "description": "F.Silkscreen 上的 線段 D2",
+                    "pos": {
+                        "x": 114.785,
+                        "y": 52.265
+                    },
+                    "uuid": "fbb8d322-b265-4cad-8683-410e9a31581e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 線段 J2",
+                    "pos": {
+                        "x": 114.8,
+                        "y": 51.27
+                    },
+                    "uuid": "63ce5f70-ae13-49aa-8991-c1842885b40a"
+                },
+                {
+                    "description": "F.Silkscreen 上的 線段 D2",
+                    "pos": {
+                        "x": 114.785,
+                        "y": 53.735
+                    },
+                    "uuid": "d480ecaf-e22a-4c71-a00b-8c9a55e6d1e2"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 線段 C19",
+                    "pos": {
+                        "x": 64.16,
+                        "y": 73.711252
+                    },
+                    "uuid": "20464cec-eb65-4395-95c8-8a6fb82b733b"
+                },
+                {
+                    "description": "C18 的參考欄位",
+                    "pos": {
+                        "x": 63.9,
+                        "y": 73.0
+                    },
+                    "uuid": "6e2c7e3b-fbe1-47e6-9ee4-1b45f86212d3"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "D10 的參考欄位",
+                    "pos": {
+                        "x": 85.6,
+                        "y": 114.9
+                    },
+                    "uuid": "ad06d322-17cd-4bee-8189-987eb66e0ca1"
+                },
+                {
+                    "description": "1 上 [/LIM_CLOSE] 的焊盤 C40 F.Cu",
+                    "pos": {
+                        "x": 85.625,
+                        "y": 114.599999
+                    },
+                    "uuid": "4b09ee49-3c3d-46b7-b5e0-191e66e7cec6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "J6 的參考欄位",
+                    "pos": {
+                        "x": 87.6,
+                        "y": 116.7
+                    },
+                    "uuid": "04a2a5f5-2908-4605-b3c2-8a4fbb628c39"
+                },
+                {
+                    "description": "1 上 [/ARM_IN] 的焊盤 D11 F.Cu",
+                    "pos": {
+                        "x": 88.3,
+                        "y": 116.2
+                    },
+                    "uuid": "4a90b92e-7d9a-491f-83e2-3d4eba57e697"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "J7 的參考欄位",
+                    "pos": {
+                        "x": 67.38,
+                        "y": 100.0
+                    },
+                    "uuid": "c15f78cc-bdce-4ac6-9e42-0a500594b114"
+                },
+                {
+                    "description": "2 上 [GND] 的焊盤 C34 F.Cu",
+                    "pos": {
+                        "x": 67.725,
+                        "y": 101.0
+                    },
+                    "uuid": "b5534af6-cf4b-4f1d-b0f9-988e33c4889a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "J10 的參考欄位",
+                    "pos": {
+                        "x": 104.4,
+                        "y": 116.7
+                    },
+                    "uuid": "3ddee528-8570-4ef9-94d8-fb831d78735e"
+                },
+                {
+                    "description": "2 上 [GND] 的焊盤 D14 F.Cu",
+                    "pos": {
+                        "x": 105.1,
+                        "y": 116.2
+                    },
+                    "uuid": "a072d643-7091-4224-ae85-d791351642b2"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "J10 的參考欄位",
+                    "pos": {
+                        "x": 104.4,
+                        "y": 116.7
+                    },
+                    "uuid": "3ddee528-8570-4ef9-94d8-fb831d78735e"
+                },
+                {
+                    "description": "1 上 [/LIM_CLOSE_IN] 的焊盤 D14 F.Cu",
+                    "pos": {
+                        "x": 103.7,
+                        "y": 116.2
+                    },
+                    "uuid": "3578cd79-22f8-4618-8fa8-65f59fc910eb"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "J9 的參考欄位",
+                    "pos": {
+                        "x": 96.0,
+                        "y": 116.7
+                    },
+                    "uuid": "d75fbfbe-d71d-483c-9cf1-4b7478bbcda6"
+                },
+                {
+                    "description": "2 上 [GND] 的焊盤 D13 F.Cu",
+                    "pos": {
+                        "x": 96.7,
+                        "y": 116.2
+                    },
+                    "uuid": "648e1cd9-b7f0-4cd9-9a25-61808eddd904"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "D7 的參考欄位",
+                    "pos": {
+                        "x": 66.0,
+                        "y": 114.9
+                    },
+                    "uuid": "403825c8-a1ff-49b3-8631-ba184b79881a"
+                },
+                {
+                    "description": "1 上 [Net-(C25-Pad1)] 的焊盤 R26 F.Cu",
+                    "pos": {
+                        "x": 65.775,
+                        "y": 114.599999
+                    },
+                    "uuid": "4339f84c-0b64-4141-a54d-40b7d3e05730"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "J5 的參考欄位",
+                    "pos": {
+                        "x": 78.6,
+                        "y": 116.7
+                    },
+                    "uuid": "f86590f2-c5e7-4283-9129-18e079d5c84b"
+                },
+                {
+                    "description": "2 上 [GND] 的焊盤 D9 F.Cu",
+                    "pos": {
+                        "x": 79.3,
+                        "y": 116.2
+                    },
+                    "uuid": "ff3c65f7-8bd4-4e32-9adf-1e0eb884731c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "D9 的參考欄位",
+                    "pos": {
+                        "x": 78.6,
+                        "y": 114.9
+                    },
+                    "uuid": "2edd4fc2-a361-492e-8ab9-f37de4d8fa72"
+                },
+                {
+                    "description": "1 上 [+3V3] 的焊盤 R50 F.Cu",
+                    "pos": {
+                        "x": 78.975,
+                        "y": 114.599999
+                    },
+                    "uuid": "e3edf52c-1c03-4098-a1c7-602de399a0de"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "D8 的參考欄位",
+                    "pos": {
+                        "x": 69.4,
+                        "y": 114.9
+                    },
+                    "uuid": "d36dcc82-3229-4df0-adb2-0791a982c7fd"
+                },
+                {
+                    "description": "1 上 [+3V3] 的焊盤 R48 F.Cu",
+                    "pos": {
+                        "x": 69.075,
+                        "y": 114.599999
+                    },
+                    "uuid": "b9135c3b-be72-447a-8bd0-35c61125823b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "C13 的參考欄位",
+                    "pos": {
+                        "x": 78.0,
+                        "y": 81.85
+                    },
+                    "uuid": "55cd14c8-6a41-4831-9ef0-611e8954ae1a"
+                },
+                {
+                    "description": "2 上 [GND] 的焊盤 C15 F.Cu",
+                    "pos": {
+                        "x": 79.225,
+                        "y": 81.55
+                    },
+                    "uuid": "b45b7e58-8b11-479e-aba3-3570b1144689"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "C14 的參考欄位",
+                    "pos": {
+                        "x": 78.0,
+                        "y": 84.25
+                    },
+                    "uuid": "5aef8f83-8643-48af-919a-b6bd8aa64fa9"
+                },
+                {
+                    "description": "1 上 [VBAT_PROT] 的焊盤 C13 F.Cu",
+                    "pos": {
+                        "x": 76.525,
+                        "y": 83.7
+                    },
+                    "uuid": "ab75c722-9891-481b-a732-6fb434ae1f2b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "C13 的參考欄位",
+                    "pos": {
+                        "x": 78.0,
+                        "y": 81.85
+                    },
+                    "uuid": "55cd14c8-6a41-4831-9ef0-611e8954ae1a"
+                },
+                {
+                    "description": "1 上 [VBAT_PROT] 的焊盤 C15 F.Cu",
+                    "pos": {
+                        "x": 77.675,
+                        "y": 81.55
+                    },
+                    "uuid": "a76929dd-23bb-43dc-b118-668b5514738c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "C14 的參考欄位",
+                    "pos": {
+                        "x": 78.0,
+                        "y": 84.25
+                    },
+                    "uuid": "5aef8f83-8643-48af-919a-b6bd8aa64fa9"
+                },
+                {
+                    "description": "2 上 [GND] 的焊盤 C13 F.Cu",
+                    "pos": {
+                        "x": 79.475,
+                        "y": 83.7
+                    },
+                    "uuid": "ecea831b-d111-4146-9243-2460ea4b1766"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "C17 的參考欄位",
+                    "pos": {
+                        "x": 67.3,
+                        "y": 73.0
+                    },
+                    "uuid": "560f4575-b775-44b4-b3e5-34bdc5cce361"
+                },
+                {
+                    "description": "1 上 [V_ACT] 的焊盤 C18 F.Cu",
+                    "pos": {
+                        "x": 66.2,
+                        "y": 74.475
+                    },
+                    "uuid": "3f9e90c6-a7b9-4be7-b32e-176a376ab5a0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "C10 的參考欄位",
+                    "pos": {
+                        "x": 94.3,
+                        "y": 73.0
+                    },
+                    "uuid": "b7bd2fd6-7348-42db-bad5-3900cb382fa3"
+                },
+                {
+                    "description": "1 上 [5V_LOGIC] 的焊盤 C11 F.Cu",
+                    "pos": {
+                        "x": 93.2,
+                        "y": 74.475
+                    },
+                    "uuid": "08f50f1e-4eaa-492f-98a1-220a8193dd50"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "C6 的參考欄位",
+                    "pos": {
+                        "x": 105.0,
+                        "y": 81.85
+                    },
+                    "uuid": "70424723-15e0-4054-8856-9546c53d477f"
+                },
+                {
+                    "description": "1 上 [VBAT_PROT] 的焊盤 C8 F.Cu",
+                    "pos": {
+                        "x": 104.675,
+                        "y": 81.55
+                    },
+                    "uuid": "46a2d6ce-fb90-4834-9169-7c13d8d830f6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "C18 的參考欄位",
+                    "pos": {
+                        "x": 63.9,
+                        "y": 73.0
+                    },
+                    "uuid": "6e2c7e3b-fbe1-47e6-9ee4-1b45f86212d3"
+                },
+                {
+                    "description": "1 上 [V_ACT] 的焊盤 C19 F.Cu",
+                    "pos": {
+                        "x": 62.8,
+                        "y": 74.475
+                    },
+                    "uuid": "4322a6e3-9932-4f6f-b68d-e4b9321f6693"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "C17 的參考欄位",
+                    "pos": {
+                        "x": 67.3,
+                        "y": 73.0
+                    },
+                    "uuid": "560f4575-b775-44b4-b3e5-34bdc5cce361"
+                },
+                {
+                    "description": "2 上 [GND] 的焊盤 C18 F.Cu",
+                    "pos": {
+                        "x": 66.2,
+                        "y": 71.525
+                    },
+                    "uuid": "eb51013b-658f-48ee-9a90-6ca3bb504d58"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "C18 的參考欄位",
+                    "pos": {
+                        "x": 63.9,
+                        "y": 73.0
+                    },
+                    "uuid": "6e2c7e3b-fbe1-47e6-9ee4-1b45f86212d3"
+                },
+                {
+                    "description": "2 上 [GND] 的焊盤 C19 F.Cu",
+                    "pos": {
+                        "x": 62.8,
+                        "y": 71.525
+                    },
+                    "uuid": "811eaa85-0b83-48ac-9614-a192ca017bdc"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "C10 的參考欄位",
+                    "pos": {
+                        "x": 94.3,
+                        "y": 73.0
+                    },
+                    "uuid": "b7bd2fd6-7348-42db-bad5-3900cb382fa3"
+                },
+                {
+                    "description": "2 上 [GND] 的焊盤 C11 F.Cu",
+                    "pos": {
+                        "x": 93.2,
+                        "y": 71.525
+                    },
+                    "uuid": "91f8bbd2-f122-4952-89b0-3282819ffddb"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "TP13 的參考欄位",
+                    "pos": {
+                        "x": 97.0,
+                        "y": 93.352
+                    },
+                    "uuid": "5d98384f-8440-497d-9856-01d8888cb05d"
+                },
+                {
+                    "description": "B.Silkscreen 上的 圓形 TP5",
+                    "pos": {
+                        "x": 99.0,
+                        "y": 93.0
+                    },
+                    "uuid": "ce946a68-1509-4e33-8c76-e40cb3338471"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "B.Silkscreen 上的 圓形 TP7",
+                    "pos": {
+                        "x": 69.0,
+                        "y": 93.6
+                    },
+                    "uuid": "0a5c1422-0bc5-421d-a8ef-39047aa1b39b"
+                },
+                {
+                    "description": "TP19 的參考欄位",
+                    "pos": {
+                        "x": 71.0,
+                        "y": 93.352
+                    },
+                    "uuid": "eb83c0e2-53b9-463c-919f-2f1e08b1a182"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "B.Silkscreen 上的 圓形 TP7",
+                    "pos": {
+                        "x": 69.0,
+                        "y": 93.6
+                    },
+                    "uuid": "0a5c1422-0bc5-421d-a8ef-39047aa1b39b"
+                },
+                {
+                    "description": "TP18 的參考欄位",
+                    "pos": {
+                        "x": 68.0,
+                        "y": 93.352
+                    },
+                    "uuid": "933617e5-6dce-469d-ad1c-1c63c971f7a0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "B.Silkscreen 上的 圓形 TP7",
+                    "pos": {
+                        "x": 69.0,
+                        "y": 93.6
+                    },
+                    "uuid": "0a5c1422-0bc5-421d-a8ef-39047aa1b39b"
+                },
+                {
+                    "description": "B.Silkscreen 上的 圓形 TP18",
+                    "pos": {
+                        "x": 68.0,
+                        "y": 95.0
+                    },
+                    "uuid": "220396a6-abb4-4139-afc9-5d01564d956c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "TP13 的參考欄位",
+                    "pos": {
+                        "x": 97.0,
+                        "y": 93.352
+                    },
+                    "uuid": "5d98384f-8440-497d-9856-01d8888cb05d"
+                },
+                {
+                    "description": "1 上 [5V_DEVKIT] 的焊盤 TP5 B.Cu",
+                    "pos": {
+                        "x": 99.0,
+                        "y": 93.0
+                    },
+                    "uuid": "9f376d12-18e2-45c4-a565-782a1fbbcc64"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "TP19 的參考欄位",
+                    "pos": {
+                        "x": 71.0,
+                        "y": 93.352
+                    },
+                    "uuid": "eb83c0e2-53b9-463c-919f-2f1e08b1a182"
+                },
+                {
+                    "description": "1 上 [VM] 的焊盤 TP7 B.Cu",
+                    "pos": {
+                        "x": 69.0,
+                        "y": 93.6
+                    },
+                    "uuid": "2f37a980-0fe4-4bf1-a66f-ca93ab5810f6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "TP18 的參考欄位",
+                    "pos": {
+                        "x": 68.0,
+                        "y": 93.352
+                    },
+                    "uuid": "933617e5-6dce-469d-ad1c-1c63c971f7a0"
+                },
+                {
+                    "description": "1 上 [VM] 的焊盤 TP7 B.Cu",
+                    "pos": {
+                        "x": 69.0,
+                        "y": 93.6
+                    },
+                    "uuid": "2f37a980-0fe4-4bf1-a66f-ca93ab5810f6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "B.Silkscreen 上的 圓形 TP7",
+                    "pos": {
+                        "x": 69.0,
+                        "y": 93.6
+                    },
+                    "uuid": "0a5c1422-0bc5-421d-a8ef-39047aa1b39b"
+                },
+                {
+                    "description": "1 上 [/MOT_OUT1] 的焊盤 TP18 B.Cu",
+                    "pos": {
+                        "x": 68.0,
+                        "y": 95.0
+                    },
+                    "uuid": "66833f4a-16c3-44ee-8e51-66aa1d12b4a4"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "B.Silkscreen 上的 圓形 TP18",
+                    "pos": {
+                        "x": 68.0,
+                        "y": 95.0
+                    },
+                    "uuid": "220396a6-abb4-4139-afc9-5d01564d956c"
+                },
+                {
+                    "description": "1 上 [VM] 的焊盤 TP7 B.Cu",
+                    "pos": {
+                        "x": 69.0,
+                        "y": 93.6
+                    },
+                    "uuid": "2f37a980-0fe4-4bf1-a66f-ca93ab5810f6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}

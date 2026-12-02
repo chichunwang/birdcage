@@ -1,0 +1,1009 @@
+** Drc report for UAV_Actuator.kicad_pcb **
+** Created on 2026-12-02T14:52:00 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 261 DRC violations **
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2864 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(77.7584 mm, 80.9982 mm): Track [/VACT_SENSE] on F.Cu, length 2.3334 mm
+    @(79.5375 mm, 80.3368 mm): Track [V_ACT] on F.Cu, length 9.4993 mm
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2864 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(78.2770 mm, 81.5168 mm): Track [/VACT_SENSE] on F.Cu, length 0.7334 mm
+    @(79.5375 mm, 80.3368 mm): Track [V_ACT] on F.Cu, length 9.4993 mm
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2864 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(75.4250 mm, 80.9982 mm): Track [/VACT_SENSE] on F.Cu, length 0.8018 mm
+    @(79.5375 mm, 80.3368 mm): Track [V_ACT] on F.Cu, length 9.4993 mm
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2864 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(72.7768 mm, 80.9982 mm): Track [/VACT_SENSE] on F.Cu, length 1.1339 mm
+    @(79.5375 mm, 80.3368 mm): Track [V_ACT] on F.Cu, length 9.4993 mm
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2969 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(87.5000 mm, 97.0000 mm): Pad 1 [/MOT_nFAULT] of TP21 on B.Cu
+    @(88.0382 mm, 98.2969 mm): Track [/V_SERVO] on B.Cu, length 1.5641 mm
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2901 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(62.0000 mm, 99.2000 mm): PTH pad 1 [/SERVO_SIG] of J8
+    @(65.8923 mm, 97.8099 mm): Track [/V_SERVO] on B.Cu, length 4.9650 mm
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2844 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(88.7992 mm, 96.0026 mm): Track [/V_SERVO] on B.Cu, length 1.5333 mm
+    @(89.4586 mm, 88.5534 mm): Track [Net-(R22-Pad2)] on B.Cu, length 9.5236 mm
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2894 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(60.9273 mm, 97.8099 mm): Track [/V_SERVO] on B.Cu, length 0.4912 mm
+    @(62.0000 mm, 99.2000 mm): PTH pad 1 [/SERVO_SIG] of J8
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2844 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(88.7992 mm, 97.5359 mm): Track [/V_SERVO] on B.Cu, length 1.0762 mm
+    @(89.4586 mm, 88.5534 mm): Track [Net-(R22-Pad2)] on B.Cu, length 9.5236 mm
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2517 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(75.7265 mm, 96.4661 mm): Track [/V_SERVO] on F.Cu, length 1.3617 mm
+    @(77.0216 mm, 96.6274 mm): Via [/MOT_EN] on F.Cu - B.Cu
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2516 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(76.6894 mm, 97.4290 mm): Track [/V_SERVO] on F.Cu, length 5.2761 mm
+    @(77.0216 mm, 96.6274 mm): Via [/MOT_EN] on F.Cu - B.Cu
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2881 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(71.6000 mm, 85.3250 mm): Pad 2 [GND] of C35 on F.Cu
+    @(71.6000 mm, 87.8645 mm): Track [VM] on F.Cu, length 4.0510 mm
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2517 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(71.2794 mm, 87.5439 mm): Track [VM] on F.Cu, length 2.3588 mm
+    @(69.6625 mm, 88.3456 mm): Via [GND] on F.Cu - B.Cu
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2681 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(68.1375 mm, 74.1500 mm): Pad 1 [GND] of U4 on F.Cu
+    @(69.3181 mm, 74.4000 mm): Track [/SW2] on F.Cu, length 0.6647 mm
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2755 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(73.8750 mm, 74.4000 mm): Track [/SW2] on F.Cu, length 4.5569 mm
+    @(68.1375 mm, 74.1500 mm): Pad 1 [GND] of U4 on F.Cu
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2596 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(69.3181 mm, 73.7353 mm): Track [/SW2] on F.Cu, length 0.7570 mm
+    @(68.1375 mm, 74.1500 mm): Pad 1 [GND] of U4 on F.Cu
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2755 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(69.3181 mm, 74.8569 mm): Track [/SW2] on F.Cu, length 0.4569 mm
+    @(68.1375 mm, 74.1500 mm): Pad 1 [GND] of U4 on F.Cu
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2718 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(92.6558 mm, 75.3411 mm): Via [Net-(U2-EN)] on F.Cu - B.Cu
+    @(94.9222 mm, 71.9125 mm): Track [VBAT_PROT] on B.Cu, length 9.5450 mm
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2675 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(66.6692 mm, 87.3023 mm): Via [Net-(J7-Pin_2)] on F.Cu - B.Cu
+    @(67.2203 mm, 86.4848 mm): Track [VM] on F.Cu, length 0.8841 mm
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2583 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(97.1375 mm, 73.9500 mm): Pad 1 [GND] of U2 on F.Cu
+    @(98.3083 mm, 74.6667 mm): Track [/SW1] on F.Cu, length 0.6667 mm
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2553 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(97.1375 mm, 73.9500 mm): Pad 1 [GND] of U2 on F.Cu
+    @(98.3083 mm, 73.5316 mm): Track [/SW1] on F.Cu, length 0.7518 mm
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2583 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(97.1375 mm, 73.9500 mm): Pad 1 [GND] of U2 on F.Cu
+    @(101.8750 mm, 74.0000 mm): Track [/SW1] on F.Cu, length 3.5667 mm
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2583 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(97.1375 mm, 73.9500 mm): Pad 1 [GND] of U2 on F.Cu
+    @(98.3083 mm, 74.0000 mm): Track [/SW1] on F.Cu, length 0.4684 mm
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2750 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(90.4772 mm, 66.0293 mm): Via [/ARM] on F.Cu - B.Cu
+    @(91.3022 mm, 58.6895 mm): Track [V_ACT] on B.Cu, length 8.9994 mm
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2844 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(89.4586 mm, 88.5534 mm): Track [Net-(R22-Pad2)] on B.Cu, length 9.5236 mm
+    @(86.6599 mm, 93.8633 mm): Track [/V_SERVO] on B.Cu, length 3.0254 mm
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2787 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(105.9583 mm, 56.7286 mm): Via [5V_LOGIC] on F.Cu - B.Cu
+    @(100.0606 mm, 57.5573 mm): Track [V_ACT] on F.Cu, length 7.6717 mm
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2851 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(88.2750 mm, 63.6000 mm): Pad 2 [GND] of C2 on F.Cu
+    @(87.9483 mm, 62.3767 mm): Track [/VBAT_FUSED] on F.Cu, length 1.7300 mm
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2518 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(90.5600 mm, 55.7700 mm): Pad 4 [Net-(Q1-G)] of Q1 on F.Cu
+    @(90.5600 mm, 55.0182 mm): Track [/VBAT_FUSED] on F.Cu, length 0.2182 mm
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2650 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(90.5600 mm, 55.1300 mm): Track [/VBAT_FUSED] on F.Cu, length 0.1118 mm
+    @(90.5600 mm, 55.7700 mm): Pad 4 [Net-(Q1-G)] of Q1 on F.Cu
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2519 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(90.0841 mm, 67.7624 mm): Via [/ENC_B] on F.Cu - B.Cu
+    @(90.4268 mm, 68.5643 mm): Track [V_ACT] on B.Cu, length 0.8992 mm
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2518 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(96.6000 mm, 54.8000 mm): Pad 7 [GND] of D1 on F.Cu
+    @(97.6018 mm, 54.8000 mm): Track [VBAT_PROT] on F.Cu, length 0.5357 mm
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2897 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(96.8000 mm, 58.1250 mm): Pad 2 [GND] of C4 on F.Cu
+    @(98.2397 mm, 56.8520 mm): Track [VBAT_PROT] on F.Cu, length 2.7833 mm
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2626 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(96.6000 mm, 54.8000 mm): Pad 7 [GND] of D1 on F.Cu
+    @(97.6018 mm, 54.0982 mm): Track [VBAT_PROT] on F.Cu, length 0.0733 mm
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2518 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(96.6000 mm, 54.8000 mm): Pad 7 [GND] of D1 on F.Cu
+    @(97.6661 mm, 55.4000 mm): Track [VBAT_PROT] on F.Cu, length 0.0909 mm
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2518 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(89.3687 mm, 80.4241 mm): Track [VBAT_PROT] on F.Cu, length 1.7060 mm
+    @(89.0513 mm, 79.6076 mm): Via [Net-(R19-Pad2)] on F.Cu - B.Cu
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2518 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(96.6000 mm, 54.8000 mm): Pad 7 [GND] of D1 on F.Cu
+    @(97.6018 mm, 54.0982 mm): Track [VBAT_PROT] on F.Cu, length 10.4750 mm
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2851 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(70.6000 mm, 70.0250 mm): Pad 2 [GND] of C15 on F.Cu
+    @(72.1487 mm, 70.0263 mm): Track [VBAT_PROT] on F.Cu, length 2.1902 mm
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2898 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(89.6903 mm, 70.1884 mm): Track [VBAT_PROT] on F.Cu, length 0.1418 mm
+    @(89.8598 mm, 69.3659 mm): Via [GND] on F.Cu - B.Cu
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2899 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(91.4000 mm, 71.8982 mm): Track [VBAT_PROT] on F.Cu, length 2.4179 mm
+    @(89.8598 mm, 69.3659 mm): Via [GND] on F.Cu - B.Cu
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2625 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(96.6000 mm, 54.8000 mm): Pad 7 [GND] of D1 on F.Cu
+    @(97.4875 mm, 54.8000 mm): Track [VBAT_PROT] on F.Cu, length 0.1143 mm
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2843 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(88.3382 mm, 68.9781 mm): Track [VBAT_PROT] on F.Cu, length 0.1010 mm
+    @(88.5693 mm, 68.1764 mm): Via [GND] on F.Cu - B.Cu
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2518 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(96.6000 mm, 54.8000 mm): Pad 7 [GND] of D1 on F.Cu
+    @(97.6018 mm, 54.8000 mm): Track [VBAT_PROT] on F.Cu, length 0.5357 mm
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2635 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(70.3089 mm, 68.1865 mm): Track [VBAT_PROT] on F.Cu, length 3.3704 mm
+    @(68.4750 mm, 69.6000 mm): Pad 2 [GND] of C13 on F.Cu
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2835 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(62.6000 mm, 71.1250 mm): Pad 2 [GND] of C14 on F.Cu
+    @(61.1665 mm, 70.5075 mm): Track [VBAT_PROT] on F.Cu, length 2.1340 mm
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2625 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(97.6018 mm, 55.3357 mm): Track [VBAT_PROT] on F.Cu, length 0.1616 mm
+    @(96.6000 mm, 54.8000 mm): Pad 7 [GND] of D1 on F.Cu
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2625 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(97.6018 mm, 54.2643 mm): Track [VBAT_PROT] on F.Cu, length 0.1616 mm
+    @(96.6000 mm, 54.8000 mm): Pad 7 [GND] of D1 on F.Cu
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2608 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(62.6000 mm, 71.1250 mm): Pad 2 [GND] of C14 on F.Cu
+    @(62.0740 mm, 69.6000 mm): Track [VBAT_PROT] on F.Cu, length 1.2834 mm
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2625 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(97.4875 mm, 54.1500 mm): Track [VBAT_PROT] on F.Cu, length 0.0625 mm
+    @(96.6000 mm, 54.8000 mm): Pad 7 [GND] of D1 on F.Cu
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2665 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(88.1729 mm, 80.4241 mm): Track [VBAT_PROT] on F.Cu, length 1.1958 mm
+    @(89.0513 mm, 79.6076 mm): Via [Net-(R19-Pad2)] on F.Cu - B.Cu
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2625 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(98.0952 mm, 56.0577 mm): Track [VBAT_PROT] on F.Cu, length 0.8594 mm
+    @(96.6000 mm, 54.8000 mm): Pad 7 [GND] of D1 on F.Cu
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2577 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(88.1553 mm, 68.8962 mm): Track [VBAT_PROT] on F.Cu, length 14.8765 mm
+    @(79.2148 mm, 68.0885 mm): Via [/MOT_EN] on F.Cu - B.Cu
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2898 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(89.6903 mm, 70.1885 mm): Track [VBAT_PROT] on F.Cu, length 0.0001 mm
+    @(89.8598 mm, 69.3659 mm): Via [GND] on F.Cu - B.Cu
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2833 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(72.1487 mm, 70.0263 mm): Track [VBAT_PROT] on F.Cu, length 2.6019 mm
+    @(70.6000 mm, 70.0250 mm): Pad 2 [GND] of C15 on F.Cu
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2517 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(87.5507 mm, 99.0986 mm): Via [/MOT_nFAULT] on F.Cu - B.Cu
+    @(88.0382 mm, 98.2969 mm): Track [/V_SERVO] on B.Cu, length 1.5641 mm
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2816 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(89.6388 mm, 70.2786 mm): Track [V_ACT] on B.Cu, length 0.6049 mm
+    @(88.8072 mm, 70.5812 mm): Via [GND] on F.Cu - B.Cu
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2517 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(89.5276 mm, 68.5643 mm): Track [V_ACT] on B.Cu, length 0.6640 mm
+    @(89.8598 mm, 69.3659 mm): Via [GND] on F.Cu - B.Cu
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2517 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(89.0581 mm, 69.0338 mm): Track [V_ACT] on B.Cu, length 0.6641 mm
+    @(89.8598 mm, 69.3659 mm): Via [GND] on F.Cu - B.Cu
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2518 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(89.6388 mm, 70.8835 mm): Track [V_ACT] on B.Cu, length 5.8216 mm
+    @(88.8072 mm, 70.5812 mm): Via [GND] on F.Cu - B.Cu
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2594 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(91.3022 mm, 67.6889 mm): Track [V_ACT] on B.Cu, length 1.2380 mm
+    @(90.0841 mm, 67.7624 mm): Via [/ENC_B] on F.Cu - B.Cu
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2898 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(64.5750 mm, 79.2000 mm): Pad 1 [Net-(U4-FB)] of R10 on F.Cu
+    @(65.6537 mm, 81.8000 mm): Track [V_ACT] on F.Cu, length 4.3186 mm
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2864 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(79.5375 mm, 80.3368 mm): Track [V_ACT] on F.Cu, length 9.4993 mm
+    @(75.4250 mm, 80.9982 mm): Track [/VACT_SENSE] on F.Cu, length 2.6482 mm
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2518 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(82.4555 mm, 72.1263 mm): Track [V_ACT] on F.Cu, length 1.7953 mm
+    @(82.4282 mm, 71.0197 mm): Via [Net-(R19-Pad2)] on F.Cu - B.Cu
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2804 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(88.5693 mm, 68.1764 mm): Via [GND] on F.Cu - B.Cu
+    @(88.2372 mm, 68.9781 mm): Track [VBAT_PROT] on F.Cu, length 0.1158 mm
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2519 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(88.8072 mm, 70.5812 mm): Via [GND] on F.Cu - B.Cu
+    @(89.5485 mm, 70.1884 mm): Track [VBAT_PROT] on F.Cu, length 1.7116 mm
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2517 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(89.8598 mm, 69.3659 mm): Via [GND] on F.Cu - B.Cu
+    @(89.5485 mm, 70.1884 mm): Track [VBAT_PROT] on F.Cu, length 1.7116 mm
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2520 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(88.8072 mm, 70.5812 mm): Via [GND] on F.Cu - B.Cu
+    @(89.0581 mm, 69.6979 mm): Track [V_ACT] on B.Cu, length 0.8212 mm
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2516 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(89.8598 mm, 69.3659 mm): Via [GND] on F.Cu - B.Cu
+    @(89.0581 mm, 69.6979 mm): Track [V_ACT] on B.Cu, length 0.8212 mm
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2517 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(97.7000 mm, 69.6000 mm): Via [GND] on F.Cu - B.Cu
+    @(96.8983 mm, 63.5017 mm): Track [VBAT_PROT] on B.Cu, length 8.4108 mm
+[clearance]: 間隙違規 (規則 'Battery-voltage track clearance to other nets' 間隙 0.3000 mm; 實際 0.2517 mm)
+    Rule: Battery-voltage track clearance to other nets; error
+    @(87.4616 mm, 87.6383 mm): Via [GND] on F.Cu - B.Cu
+    @(86.6599 mm, 81.8710 mm): Track [/V_SERVO] on B.Cu, length 11.9923 mm
+[copper_edge_clearance]: 電路板邊緣間隙違規 (電路板設定中的 "板邊" 約束 間隙 0.5000 mm; 實際 0.3300 mm)
+    Rule: 電路板設定中的 "板邊" 約束; error
+    @(60.0000 mm, 50.0000 mm): Rectangle on Edge.Cuts
+    @(60.5800 mm, 98.1572 mm): Track [/V_SERVO] on B.Cu, length 2.1628 mm
+[copper_edge_clearance]: 電路板邊緣間隙違規 (電路板設定中的 "板邊" 約束 間隙 0.5000 mm; 實際 0.3300 mm)
+    Rule: 電路板設定中的 "板邊" 約束; error
+    @(60.0000 mm, 50.0000 mm): Rectangle on Edge.Cuts
+    @(60.9273 mm, 97.8099 mm): Track [/V_SERVO] on B.Cu, length 0.4912 mm
+[copper_edge_clearance]: 電路板邊緣間隙違規 (電路板設定中的 "板邊" 約束 間隙 0.5000 mm; 實際 0.3300 mm)
+    Rule: 電路板設定中的 "板邊" 約束; error
+    @(60.0000 mm, 50.0000 mm): Rectangle on Edge.Cuts
+    @(60.5800 mm, 100.3200 mm): Track [/V_SERVO] on B.Cu, length 2.0082 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(82.4555 mm, 72.1263 mm): Track [V_ACT] on F.Cu, length 1.7953 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(100.0606 mm, 57.5573 mm): Track [V_ACT] on F.Cu, length 7.6717 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(65.6537 mm, 81.8000 mm): Track [V_ACT] on F.Cu, length 4.3186 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(79.5375 mm, 80.3368 mm): Track [V_ACT] on F.Cu, length 9.4993 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.6000 mm)
+    Rule: HighCurrent minimum width; error
+    @(70.0382 mm, 80.3368 mm): Track [V_ACT] on F.Cu, length 2.0693 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.6000 mm)
+    Rule: HighCurrent minimum width; error
+    @(107.7323 mm, 57.5573 mm): Track [V_ACT] on F.Cu, length 2.0403 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.6000 mm)
+    Rule: HighCurrent minimum width; error
+    @(82.0375 mm, 79.9000 mm): Track [V_ACT] on F.Cu, length 3.5355 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(100.0606 mm, 57.5573 mm): Track [V_ACT] on B.Cu, length 1.7733 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(91.3022 mm, 67.6889 mm): Track [V_ACT] on B.Cu, length 1.2380 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(89.6388 mm, 70.8835 mm): Track [V_ACT] on B.Cu, length 5.8216 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(89.0581 mm, 69.0338 mm): Track [V_ACT] on B.Cu, length 0.6641 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(98.8067 mm, 56.3034 mm): Track [V_ACT] on B.Cu, length 5.1184 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(93.6883 mm, 56.3034 mm): Track [V_ACT] on B.Cu, length 3.3745 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(89.5276 mm, 68.5643 mm): Track [V_ACT] on B.Cu, length 0.6640 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(89.6388 mm, 70.2786 mm): Track [V_ACT] on B.Cu, length 0.6049 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(91.3022 mm, 58.6895 mm): Track [V_ACT] on B.Cu, length 8.9994 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(90.4268 mm, 68.5643 mm): Track [V_ACT] on B.Cu, length 0.8992 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.6000 mm)
+    Rule: HighCurrent minimum width; error
+    @(85.5223 mm, 75.0000 mm): Track [V_ACT] on B.Cu, length 0.5223 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(89.0581 mm, 69.6979 mm): Track [V_ACT] on B.Cu, length 0.8212 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.8000 mm)
+    Rule: HighCurrent minimum width; error
+    @(99.6750 mm, 61.8000 mm): Track [VBAT_PROT] on F.Cu, length 2.1500 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(72.1487 mm, 70.0263 mm): Track [VBAT_PROT] on F.Cu, length 2.6019 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(89.6903 mm, 70.1885 mm): Track [VBAT_PROT] on F.Cu, length 0.0001 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(88.1553 mm, 68.8962 mm): Track [VBAT_PROT] on F.Cu, length 14.8765 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.8000 mm)
+    Rule: HighCurrent minimum width; error
+    @(81.2378 mm, 83.3496 mm): Track [VBAT_PROT] on F.Cu, length 0.1501 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.6000 mm)
+    Rule: HighCurrent minimum width; error
+    @(97.1375 mm, 71.6758 mm): Track [VBAT_PROT] on F.Cu, length 0.3742 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.2500 mm)
+    Rule: HighCurrent minimum width; error
+    @(98.0952 mm, 56.0577 mm): Track [VBAT_PROT] on F.Cu, length 0.8594 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(88.1729 mm, 80.4241 mm): Track [VBAT_PROT] on F.Cu, length 1.1958 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.8000 mm)
+    Rule: HighCurrent minimum width; error
+    @(96.8000 mm, 61.0750 mm): Track [VBAT_PROT] on F.Cu, length 3.5375 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.2500 mm)
+    Rule: HighCurrent minimum width; error
+    @(97.4875 mm, 54.1500 mm): Track [VBAT_PROT] on F.Cu, length 0.0625 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(62.0740 mm, 69.6000 mm): Track [VBAT_PROT] on F.Cu, length 1.2834 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.2500 mm)
+    Rule: HighCurrent minimum width; error
+    @(97.6018 mm, 54.2643 mm): Track [VBAT_PROT] on F.Cu, length 0.1616 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.8000 mm)
+    Rule: HighCurrent minimum width; error
+    @(81.2378 mm, 83.4997 mm): Track [VBAT_PROT] on F.Cu, length 2.4046 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.2500 mm)
+    Rule: HighCurrent minimum width; error
+    @(97.6018 mm, 55.3357 mm): Track [VBAT_PROT] on F.Cu, length 0.1616 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(61.1665 mm, 70.5075 mm): Track [VBAT_PROT] on F.Cu, length 2.1340 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.6000 mm)
+    Rule: HighCurrent minimum width; error
+    @(68.8125 mm, 71.5750 mm): Track [VBAT_PROT] on F.Cu, length 1.7875 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(70.3089 mm, 68.1865 mm): Track [VBAT_PROT] on F.Cu, length 3.3704 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(97.6018 mm, 54.8000 mm): Track [VBAT_PROT] on F.Cu, length 0.5357 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(88.3382 mm, 68.9781 mm): Track [VBAT_PROT] on F.Cu, length 0.1010 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.6000 mm)
+    Rule: HighCurrent minimum width; error
+    @(99.6000 mm, 71.1750 mm): Track [VBAT_PROT] on F.Cu, length 1.9617 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.2500 mm)
+    Rule: HighCurrent minimum width; error
+    @(97.4875 mm, 54.8000 mm): Track [VBAT_PROT] on F.Cu, length 0.1143 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.6000 mm)
+    Rule: HighCurrent minimum width; error
+    @(93.2625 mm, 61.0750 mm): Track [VBAT_PROT] on F.Cu, length 0.1768 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(91.4000 mm, 71.8982 mm): Track [VBAT_PROT] on F.Cu, length 2.4179 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.6000 mm)
+    Rule: HighCurrent minimum width; error
+    @(97.6383 mm, 71.1750 mm): Track [VBAT_PROT] on F.Cu, length 0.7082 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(89.6903 mm, 70.1884 mm): Track [VBAT_PROT] on F.Cu, length 0.1418 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(72.1487 mm, 70.0263 mm): Track [VBAT_PROT] on F.Cu, length 2.1902 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(97.6018 mm, 54.0982 mm): Track [VBAT_PROT] on F.Cu, length 10.4750 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(89.3687 mm, 80.4241 mm): Track [VBAT_PROT] on F.Cu, length 1.7060 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(100.9000 mm, 55.4000 mm): Track [VBAT_PROT] on F.Cu, length 3.2339 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(97.6661 mm, 55.4000 mm): Track [VBAT_PROT] on F.Cu, length 0.0909 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(88.2372 mm, 68.9781 mm): Track [VBAT_PROT] on F.Cu, length 0.1158 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(108.0768 mm, 54.0982 mm): Track [VBAT_PROT] on F.Cu, length 1.5531 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.3748 mm)
+    Rule: HighCurrent minimum width; error
+    @(97.6018 mm, 54.0982 mm): Track [VBAT_PROT] on F.Cu, length 0.0733 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.6000 mm)
+    Rule: HighCurrent minimum width; error
+    @(68.1375 mm, 72.2500 mm): Track [VBAT_PROT] on F.Cu, length 0.9546 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(89.5485 mm, 70.1884 mm): Track [VBAT_PROT] on F.Cu, length 1.7116 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(98.2397 mm, 56.8520 mm): Track [VBAT_PROT] on F.Cu, length 2.7833 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(97.6018 mm, 54.8000 mm): Track [VBAT_PROT] on F.Cu, length 0.5357 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.8000 mm)
+    Rule: HighCurrent minimum width; error
+    @(94.0723 mm, 57.2255 mm): Track [VBAT_PROT] on B.Cu, length 3.2468 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(88.1729 mm, 79.5139 mm): Track [VBAT_PROT] on B.Cu, length 3.4119 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(88.1729 mm, 78.6618 mm): Track [VBAT_PROT] on B.Cu, length 0.8521 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.6000 mm)
+    Rule: HighCurrent minimum width; error
+    @(84.2838 mm, 79.9911 mm): Track [VBAT_PROT] on B.Cu, length 1.8822 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(88.1729 mm, 79.5139 mm): Track [VBAT_PROT] on B.Cu, length 0.9102 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(94.9222 mm, 71.9125 mm): Track [VBAT_PROT] on B.Cu, length 9.5450 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.6000 mm)
+    Rule: HighCurrent minimum width; error
+    @(84.7610 mm, 79.5139 mm): Track [VBAT_PROT] on B.Cu, length 0.6749 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.6000 mm)
+    Rule: HighCurrent minimum width; error
+    @(84.2838 mm, 81.8733 mm): Track [VBAT_PROT] on B.Cu, length 2.0878 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.6000 mm)
+    Rule: HighCurrent minimum width; error
+    @(82.8075 mm, 83.3496 mm): Track [VBAT_PROT] on B.Cu, length 1.5697 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(96.8983 mm, 63.5017 mm): Track [VBAT_PROT] on B.Cu, length 8.4108 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.8000 mm)
+    Rule: HighCurrent minimum width; error
+    @(88.7600 mm, 62.3767 mm): Track [/VBAT_FUSED] on F.Cu, length 0.8117 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.8000 mm)
+    Rule: HighCurrent minimum width; error
+    @(96.5995 mm, 59.4881 mm): Track [/VBAT_FUSED] on F.Cu, length 0.9114 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.6000 mm)
+    Rule: HighCurrent minimum width; error
+    @(95.2500 mm, 59.0500 mm): Track [/VBAT_FUSED] on F.Cu, length 2.1125 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.6000 mm)
+    Rule: HighCurrent minimum width; error
+    @(89.4358 mm, 62.3767 mm): Track [/VBAT_FUSED] on F.Cu, length 2.0177 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.8000 mm)
+    Rule: HighCurrent minimum width; error
+    @(88.7600 mm, 62.3767 mm): Track [/VBAT_FUSED] on F.Cu, length 0.6758 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.8000 mm)
+    Rule: HighCurrent minimum width; error
+    @(87.5000 mm, 54.8000 mm): Track [/VBAT_FUSED] on F.Cu, length 3.0600 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.2500 mm)
+    Rule: HighCurrent minimum width; error
+    @(90.5600 mm, 55.1300 mm): Track [/VBAT_FUSED] on F.Cu, length 0.1118 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(90.5600 mm, 55.0182 mm): Track [/VBAT_FUSED] on F.Cu, length 0.2182 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.8000 mm)
+    Rule: HighCurrent minimum width; error
+    @(90.5600 mm, 54.8000 mm): Track [/VBAT_FUSED] on F.Cu, length 0.3300 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(87.9483 mm, 62.3767 mm): Track [/VBAT_FUSED] on F.Cu, length 1.7300 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.6000 mm)
+    Rule: HighCurrent minimum width; error
+    @(101.0020 mm, 57.1718 mm): Track [/VBAT_FUSED] on B.Cu, length 0.8011 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.6000 mm)
+    Rule: HighCurrent minimum width; error
+    @(99.3818 mm, 55.5516 mm): Track [/VBAT_FUSED] on B.Cu, length 2.2913 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(93.3149 mm, 55.5516 mm): Track [/VBAT_FUSED] on B.Cu, length 6.0669 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(88.7600 mm, 60.1065 mm): Track [/VBAT_FUSED] on B.Cu, length 6.4416 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.6000 mm)
+    Rule: HighCurrent minimum width; error
+    @(101.0020 mm, 57.9729 mm): Track [/VBAT_FUSED] on B.Cu, length 2.1428 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(98.3083 mm, 74.0000 mm): Track [/SW1] on F.Cu, length 0.4684 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(101.8750 mm, 74.0000 mm): Track [/SW1] on F.Cu, length 3.5667 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.6000 mm)
+    Rule: HighCurrent minimum width; error
+    @(97.7767 mm, 73.0000 mm): Track [/SW1] on F.Cu, length 0.6392 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(98.3083 mm, 73.5316 mm): Track [/SW1] on F.Cu, length 0.7518 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(98.3083 mm, 74.6667 mm): Track [/SW1] on F.Cu, length 0.6667 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.8000 mm)
+    Rule: HighCurrent minimum width; error
+    @(96.7750 mm, 76.2000 mm): Track [/SW1] on F.Cu, length 2.1684 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(73.8750 mm, 74.4000 mm): Track [/SW2] on F.Cu, length 4.5569 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(69.3181 mm, 74.8569 mm): Track [/SW2] on F.Cu, length 0.4569 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(69.3181 mm, 73.7353 mm): Track [/SW2] on F.Cu, length 0.7570 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.8000 mm)
+    Rule: HighCurrent minimum width; error
+    @(67.7750 mm, 76.4000 mm): Track [/SW2] on F.Cu, length 2.1823 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(69.3181 mm, 74.4000 mm): Track [/SW2] on F.Cu, length 0.6647 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.6000 mm)
+    Rule: HighCurrent minimum width; error
+    @(68.7828 mm, 73.2000 mm): Track [/SW2] on F.Cu, length 0.6453 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(71.2794 mm, 87.5439 mm): Track [VM] on F.Cu, length 2.3588 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.6000 mm)
+    Rule: HighCurrent minimum width; error
+    @(68.6000 mm, 87.8645 mm): Track [VM] on F.Cu, length 1.9512 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(67.2203 mm, 86.4848 mm): Track [VM] on F.Cu, length 0.8841 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.6000 mm)
+    Rule: HighCurrent minimum width; error
+    @(66.3362 mm, 86.4848 mm): Track [VM] on F.Cu, length 0.9750 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.8000 mm)
+    Rule: HighCurrent minimum width; error
+    @(68.9206 mm, 87.5439 mm): Track [VM] on F.Cu, length 0.4534 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.8000 mm)
+    Rule: HighCurrent minimum width; error
+    @(68.6000 mm, 88.2250 mm): Track [VM] on F.Cu, length 0.3605 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.8000 mm)
+    Rule: HighCurrent minimum width; error
+    @(65.2101 mm, 94.9481 mm): Track [VM] on F.Cu, length 2.2168 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(71.6000 mm, 87.8645 mm): Track [VM] on F.Cu, length 4.0510 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.8000 mm)
+    Rule: HighCurrent minimum width; error
+    @(79.6000 mm, 82.4000 mm): Track [VM] on B.Cu, length 3.6770 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.6000 mm)
+    Rule: HighCurrent minimum width; error
+    @(65.6468 mm, 94.5114 mm): Track [VM] on B.Cu, length 7.3372 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(82.4625 mm, 82.4000 mm): Track [VM] on B.Cu, length 2.8625 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(76.6894 mm, 97.4290 mm): Track [/V_SERVO] on F.Cu, length 5.2761 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.8000 mm)
+    Rule: HighCurrent minimum width; error
+    @(81.9655 mm, 97.4290 mm): Track [/V_SERVO] on F.Cu, length 1.2715 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(75.7265 mm, 96.4661 mm): Track [/V_SERVO] on F.Cu, length 1.3617 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(88.7992 mm, 97.5359 mm): Track [/V_SERVO] on B.Cu, length 1.0762 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(60.5800 mm, 98.1572 mm): Track [/V_SERVO] on B.Cu, length 2.1628 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(60.9273 mm, 97.8099 mm): Track [/V_SERVO] on B.Cu, length 0.4912 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.6000 mm)
+    Rule: HighCurrent minimum width; error
+    @(85.2072 mm, 80.4183 mm): Track [/V_SERVO] on B.Cu, length 2.0544 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(88.7992 mm, 96.0026 mm): Track [/V_SERVO] on B.Cu, length 1.5333 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.6000 mm)
+    Rule: HighCurrent minimum width; error
+    @(70.9199 mm, 96.4662 mm): Track [/V_SERVO] on B.Cu, length 3.6839 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(65.8923 mm, 97.8099 mm): Track [/V_SERVO] on B.Cu, length 4.9650 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.6000 mm)
+    Rule: HighCurrent minimum width; error
+    @(86.4741 mm, 98.2969 mm): Track [/V_SERVO] on B.Cu, length 0.6954 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.6000 mm)
+    Rule: HighCurrent minimum width; error
+    @(70.9199 mm, 96.4661 mm): Track [/V_SERVO] on B.Cu, length 0.0001 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(86.6599 mm, 81.8710 mm): Track [/V_SERVO] on B.Cu, length 11.9923 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(86.6599 mm, 93.8633 mm): Track [/V_SERVO] on B.Cu, length 3.0254 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(60.5800 mm, 100.3200 mm): Track [/V_SERVO] on B.Cu, length 2.0082 mm
+[track_width]: 走線寬度 (規則 'HighCurrent minimum width' 最小寬度 1.0000 mm; 實際 0.5000 mm)
+    Rule: HighCurrent minimum width; error
+    @(88.0382 mm, 98.2969 mm): Track [/V_SERVO] on B.Cu, length 1.5641 mm
+[track_width]: 走線寬度 (規則 'Motor output minimum width' 最小寬度 0.5000 mm; 實際 0.3750 mm)
+    Rule: Motor output minimum width; error
+    @(76.8625 mm, 90.1260 mm): Track [/MOT_OUT1] on F.Cu, length 0.5990 mm
+[track_width]: 走線寬度 (電路板中的約束 最小寬度 0.2000 mm; 實際 0.1874 mm)
+    Rule: 網路類 'Default'; error
+    @(76.9481 mm, 91.2894 mm): Track [Net-(U10-IMODE)] on F.Cu, length 0.8586 mm
+[track_width]: 走線寬度 (電路板中的約束 最小寬度 0.2000 mm; 實際 0.1874 mm)
+    Rule: 網路類 'Default'; error
+    @(76.8625 mm, 91.3750 mm): Track [Net-(U10-IMODE)] on F.Cu, length 0.1211 mm
+[starved_thermal]: 緩釋熱焊盤 (花焊盤) 與覆銅的連接不完整 (層 F.Cu; 覆銅 最小引線數量 2; 實際 1)
+    Local override; error
+    @(60.3000 mm, 50.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(113.0000 mm, 75.6250 mm): Pad 2 [GND] of C22 on F.Cu
+[starved_thermal]: 緩釋熱焊盤 (花焊盤) 與覆銅的連接不完整 (層 F.Cu; 覆銅 最小引線數量 2; 實際 1)
+    Local override; error
+    @(60.3000 mm, 50.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(81.2250 mm, 88.0000 mm): Pad 2 [GND] of R33 on F.Cu
+[starved_thermal]: 緩釋熱焊盤 (花焊盤) 與覆銅的連接不完整 (層 F.Cu; 覆銅 最小引線數量 2; 實際 1)
+    Local override; error
+    @(60.3000 mm, 50.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(103.5750 mm, 92.2000 mm): Pad 2 [GND] of C26 on F.Cu
+[starved_thermal]: 緩釋熱焊盤 (花焊盤) 與覆銅的連接不完整 (層 F.Cu; 覆銅 最小引線數量 2; 實際 1)
+    Local override; error
+    @(60.3000 mm, 50.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(77.3250 mm, 103.4000 mm): Pad 2 [GND] of R23 on F.Cu
+[starved_thermal]: 緩釋熱焊盤 (花焊盤) 與覆銅的連接不完整 (層 F.Cu; 覆銅 最小引線數量 2; 實際 1)
+    Local override; error
+    @(60.3000 mm, 50.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(106.3000 mm, 55.4000 mm): Pad 2 [GND] of C3 on F.Cu
+[starved_thermal]: 緩釋熱焊盤 (花焊盤) 與覆銅的連接不完整 (層 F.Cu; 覆銅 最小引線數量 2; 實際 1)
+    Local override; error
+    @(60.3000 mm, 50.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(67.4250 mm, 105.6000 mm): Pad 2 [GND] of R26 on F.Cu
+[starved_thermal]: 緩釋熱焊盤 (花焊盤) 與覆銅的連接不完整 (層 F.Cu; 覆銅 最小引線數量 2; 實際 1)
+    Local override; error
+    @(60.3000 mm, 50.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(65.4000 mm, 88.5000 mm): Pad 1 [GND] of J7 on F.Cu
+[starved_thermal]: 緩釋熱焊盤 (花焊盤) 與覆銅的連接不完整 (層 F.Cu; 覆銅 最小引線數量 2; 實際 1)
+    Local override; error
+    @(60.3000 mm, 50.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(101.3250 mm, 64.2000 mm): Pad 2 [GND] of R3 on F.Cu
+[starved_thermal]: 緩釋熱焊盤 (花焊盤) 與覆銅的連接不完整 (層 F.Cu; 覆銅 最小引線數量 2; 實際 1)
+    Local override; error
+    @(60.3000 mm, 50.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(97.9750 mm, 92.2000 mm): Pad 2 [GND] of C24 on F.Cu
+[starved_thermal]: 緩釋熱焊盤 (花焊盤) 與覆銅的連接不完整 (層 F.Cu; 覆銅 最小引線數量 2; 實際 1)
+    Local override; error
+    @(60.3000 mm, 50.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(90.4625 mm, 89.9500 mm): Pad 3 [GND] of U5 on F.Cu
+[starved_thermal]: 緩釋熱焊盤 (花焊盤) 與覆銅的連接不完整 (層 F.Cu; 覆銅 最小引線數量 2; 實際 1)
+    Local override; error
+    @(60.3000 mm, 50.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(79.3000 mm, 107.2000 mm): Pad 2 [GND] of D9 on F.Cu
+[starved_thermal]: 緩釋熱焊盤 (花焊盤) 與覆銅的連接不完整 (層 F.Cu; 覆銅 最小引線數量 2; 實際 1)
+    Local override; error
+    @(60.3000 mm, 50.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(84.5250 mm, 95.5000 mm): Pad 2 [GND] of R31 on F.Cu
+[starved_thermal]: 緩釋熱焊盤 (花焊盤) 與覆銅的連接不完整 (層 F.Cu; 覆銅 最小引線數量 2; 實際 1)
+    Local override; error
+    @(60.3000 mm, 50.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(76.9750 mm, 81.8000 mm): Pad 2 [GND] of C20 on F.Cu
+[starved_thermal]: 緩釋熱焊盤 (花焊盤) 與覆銅的連接不完整 (層 F.Cu; 覆銅 最小引線數量 2; 實際 1)
+    Local override; error
+    @(60.3000 mm, 50.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(96.0625 mm, 96.5500 mm): Pad 3 [GND] of U9 on F.Cu
+[starved_thermal]: 緩釋熱焊盤 (花焊盤) 與覆銅的連接不完整 (層 F.Cu; 覆銅 最小引線數量 2; 實際 1)
+    Local override; error
+    @(60.3000 mm, 50.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(90.8625 mm, 60.0000 mm): Pad 2 [GND] of U1 on F.Cu
+[starved_thermal]: 緩釋熱焊盤 (花焊盤) 與覆銅的連接不完整 (層 F.Cu; 覆銅 最小引線數量 2; 實際 1)
+    Local override; error
+    @(60.3000 mm, 50.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(97.9750 mm, 98.8000 mm): Pad 2 [GND] of C29 on F.Cu
+[starved_thermal]: 緩釋熱焊盤 (花焊盤) 與覆銅的連接不完整 (層 F.Cu; 覆銅 最小引線數量 2; 實際 1)
+    Local override; error
+    @(60.3000 mm, 50.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(73.6250 mm, 81.8000 mm): Pad 2 [GND] of R13 on F.Cu
+[starved_thermal]: 緩釋熱焊盤 (花焊盤) 與覆銅的連接不完整 (層 F.Cu; 覆銅 最小引線數量 2; 實際 1)
+    Local override; error
+    @(60.3000 mm, 50.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(71.1375 mm, 94.6250 mm): Pad 15 [GND] of U10 on F.Cu
+[starved_thermal]: 緩釋熱焊盤 (花焊盤) 與覆銅的連接不完整 (層 F.Cu; 覆銅 最小引線數量 2; 實際 1)
+    Local override; error
+    @(60.3000 mm, 50.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(71.1375 mm, 95.2750 mm): Pad 16 [GND] of U10 on F.Cu
+[starved_thermal]: 緩釋熱焊盤 (花焊盤) 與覆銅的連接不完整 (層 F.Cu; 覆銅 最小引線數量 2; 實際 1)
+    Local override; error
+    @(60.3000 mm, 50.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(103.8750 mm, 80.8000 mm): Pad 2 [GND] of C10 on F.Cu
+[starved_thermal]: 緩釋熱焊盤 (花焊盤) 與覆銅的連接不完整 (層 F.Cu; 覆銅 最小引線數量 2; 實際 1)
+    Local override; error
+    @(60.3000 mm, 50.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(104.7750 mm, 64.2000 mm): Pad 2 [GND] of C5 on F.Cu
+[starved_thermal]: 緩釋熱焊盤 (花焊盤) 與覆銅的連接不完整 (層 F.Cu; 覆銅 最小引線數量 2; 實際 1)
+    Local override; error
+    @(60.3000 mm, 50.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(86.3000 mm, 107.2000 mm): Pad 2 [GND] of D10 on F.Cu
+[starved_thermal]: 緩釋熱焊盤 (花焊盤) 與覆銅的連接不完整 (層 F.Cu; 覆銅 最小引線數量 2; 實際 1)
+    Local override; error
+    @(60.3000 mm, 50.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(79.8500 mm, 109.7500 mm): Pad 3 [GND] of J5 on F.Cu
+[starved_thermal]: 緩釋熱焊盤 (花焊盤) 與覆銅的連接不完整 (層 F.Cu; 覆銅 最小引線數量 2; 實際 1)
+    Local override; error
+    @(60.3000 mm, 50.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(77.2750 mm, 105.6000 mm): Pad 2 [GND] of C39 on F.Cu
+[starved_thermal]: 緩釋熱焊盤 (花焊盤) 與覆銅的連接不完整 (層 F.Cu; 覆銅 最小引線數量 2; 實際 1)
+    Local override; error
+    @(60.3000 mm, 50.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(68.4750 mm, 69.6000 mm): Pad 2 [GND] of C13 on F.Cu
+[starved_thermal]: 緩釋熱焊盤 (花焊盤) 與覆銅的連接不完整 (層 F.Cu; 覆銅 最小引線數量 2; 實際 1)
+    Local override; error
+    @(60.3000 mm, 50.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(92.2250 mm, 76.8000 mm): Pad 2 [GND] of R5 on F.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(69.1286 mm, 101.5705 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(104.7725 mm, 81.5121 mm): Via [GND] on F.Cu - B.Cu
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: 電路板設定中的 "絲印" 約束; warning
+    @(60.0000 mm, 50.0000 mm): Rectangle on Edge.Cuts
+    @(117.0000 mm, 49.6000 mm): Footprint text of J2 (J1)
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: 電路板設定中的 "絲印" 約束; warning
+    @(60.0000 mm, 50.0000 mm): Rectangle on Edge.Cuts
+    @(139.8600 mm, 49.6000 mm): Footprint text of J2 (J3)
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: 電路板設定中的 "絲印" 約束; warning
+    @(60.0000 mm, 50.0000 mm): Rectangle on Edge.Cuts
+    @(60.0000 mm, 58.4000 mm): Reference field of J1
+[silk_overlap]: Silkscreen clearance
+    Rule: 電路板設定中的 "絲印" 約束; warning
+    @(84.4887 mm, 72.1600 mm): Segment of C17 on F.Silkscreen
+    @(85.2000 mm, 72.1000 mm): Reference field of C18
+[silk_overlap]: Silkscreen clearance
+    Rule: 電路板設定中的 "絲印" 約束; warning
+    @(85.2000 mm, 75.7000 mm): Reference field of C19
+    @(84.4887 mm, 75.7600 mm): Segment of C18 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 電路板設定中的 "絲印" 約束; warning
+    @(66.8594 mm, 75.8900 mm): Segment of C16 on F.Silkscreen
+    @(67.0000 mm, 75.6000 mm): Reference field of U4
+[silk_overlap]: Silkscreen clearance
+    Rule: 電路板設定中的 "絲印" 約束; warning
+    @(114.8000 mm, 51.2700 mm): Segment of J2 on F.Silkscreen
+    @(114.7850 mm, 52.2650 mm): Segment of D2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 電路板設定中的 "絲印" 約束; warning
+    @(114.8000 mm, 51.2700 mm): Segment of J2 on F.Silkscreen
+    @(114.7850 mm, 53.7350 mm): Segment of D2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 電路板設定中的 "絲印" 約束; warning
+    @(95.8594 mm, 75.6900 mm): Segment of C9 on F.Silkscreen
+    @(96.0000 mm, 75.4000 mm): Reference field of U2
+[silk_overlap]: Silkscreen clearance
+    Rule: 電路板設定中的 "絲印" 約束; warning
+    @(105.1000 mm, 107.8000 mm): Segment of D14 on F.Silkscreen
+    @(104.4000 mm, 107.7000 mm): Reference field of J10
+[silk_overlap]: Silkscreen clearance
+    Rule: 電路板設定中的 "絲印" 約束; warning
+    @(96.7000 mm, 107.8000 mm): Segment of D13 on F.Silkscreen
+    @(96.0000 mm, 107.7000 mm): Reference field of J9
+[silk_overlap]: Silkscreen clearance
+    Rule: 電路板設定中的 "絲印" 約束; warning
+    @(87.6000 mm, 107.7000 mm): Reference field of J6
+    @(87.7400 mm, 106.6000 mm): Segment of D11 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 電路板設定中的 "絲印" 約束; warning
+    @(87.6000 mm, 107.7000 mm): Reference field of J6
+    @(89.7000 mm, 107.8000 mm): Segment of D11 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 電路板設定中的 "絲印" 約束; warning
+    @(86.2594 mm, 106.1100 mm): Segment of C40 on F.Silkscreen
+    @(85.6000 mm, 105.9000 mm): Reference field of D10
+[silk_overlap]: Silkscreen clearance
+    Rule: 電路板設定中的 "絲印" 約束; warning
+    @(79.3000 mm, 107.8000 mm): Segment of D9 on F.Silkscreen
+    @(78.6000 mm, 107.7000 mm): Reference field of J5
+[silk_overlap]: Silkscreen clearance
+    Rule: 電路板設定中的 "絲印" 約束; warning
+    @(91.6000 mm, 93.2000 mm): Reference field of U8
+    @(91.4594 mm, 92.7100 mm): Segment of C23 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 電路板設定中的 "絲印" 約束; warning
+    @(97.2000 mm, 93.2000 mm): Reference field of U9
+    @(97.0594 mm, 92.7100 mm): Segment of C24 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 電路板設定中的 "絲印" 約束; warning
+    @(69.6627 mm, 106.1225 mm): Segment of R48 on F.Silkscreen
+    @(69.4000 mm, 105.9000 mm): Reference field of D8
+[silk_overlap]: Silkscreen clearance
+    Rule: 電路板設定中的 "絲印" 約束; warning
+    @(66.0000 mm, 105.9000 mm): Reference field of D7
+    @(66.3627 mm, 106.1225 mm): Segment of R26 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 電路板設定中的 "絲印" 約束; warning
+    @(68.1400 mm, 106.6000 mm): Segment of D8 on F.Silkscreen
+    @(67.5000 mm, 107.7000 mm): Reference field of J4
+[silk_overlap]: Silkscreen clearance
+    Rule: 電路板設定中的 "絲印" 約束; warning
+    @(70.1000 mm, 107.8000 mm): Segment of D8 on F.Silkscreen
+    @(67.5000 mm, 107.7000 mm): Reference field of J4
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(85.2000 mm, 75.7000 mm): Reference field of C19
+    @(83.7250 mm, 74.4000 mm): Pad 1 [V_ACT] of C18 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(85.2000 mm, 75.7000 mm): Reference field of C19
+    @(86.6750 mm, 74.4000 mm): Pad 2 [GND] of C18 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(67.0000 mm, 75.6000 mm): Reference field of U4
+    @(66.2250 mm, 76.4000 mm): Pad 1 [Net-(U4-CB)] of C16 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(67.0000 mm, 75.6000 mm): Reference field of U4
+    @(67.7750 mm, 76.4000 mm): Pad 2 [/SW2] of C16 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(96.0000 mm, 75.4000 mm): Reference field of U2
+    @(95.2250 mm, 76.2000 mm): Pad 1 [Net-(U2-CB)] of C9 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(96.0000 mm, 75.4000 mm): Reference field of U2
+    @(96.7750 mm, 76.2000 mm): Pad 2 [/SW1] of C9 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(85.2000 mm, 72.1000 mm): Reference field of C18
+    @(86.6750 mm, 70.8000 mm): Pad 2 [GND] of C17 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(85.2000 mm, 72.1000 mm): Reference field of C18
+    @(83.7250 mm, 70.8000 mm): Pad 1 [V_ACT] of C17 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(104.4000 mm, 107.7000 mm): Reference field of J10
+    @(103.7000 mm, 107.2000 mm): Pad 1 [/LIM_CLOSE_IN] of D14 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(104.4000 mm, 107.7000 mm): Reference field of J10
+    @(105.1000 mm, 107.2000 mm): Pad 2 [GND] of D14 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(96.0000 mm, 107.7000 mm): Reference field of J9
+    @(96.7000 mm, 107.2000 mm): Pad 2 [GND] of D13 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(87.6000 mm, 107.7000 mm): Reference field of J6
+    @(88.3000 mm, 107.2000 mm): Pad 1 [/ARM_IN] of D11 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(85.6000 mm, 105.9000 mm): Reference field of D10
+    @(85.6250 mm, 105.6000 mm): Pad 1 [/LIM_CLOSE] of C40 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(78.6000 mm, 105.9000 mm): Reference field of D9
+    @(78.9750 mm, 105.6000 mm): Pad 1 [+3V3] of R50 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(78.6000 mm, 107.7000 mm): Reference field of J5
+    @(79.3000 mm, 107.2000 mm): Pad 2 [GND] of D9 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(69.4000 mm, 105.9000 mm): Reference field of D8
+    @(69.0750 mm, 105.6000 mm): Pad 1 [+3V3] of R48 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(66.0000 mm, 105.9000 mm): Reference field of D7
+    @(65.7750 mm, 105.6000 mm): Pad 1 [Net-(C25-Pad1)] of R26 on F.Cu
+
+** Found 18 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(60.3000 mm, 50.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(60.3000 mm, 50.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(68.4750 mm, 69.6000 mm): Pad 2 [GND] of C13 on F.Cu
+    @(69.4999 mm, 70.3445 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(69.1286 mm, 101.5705 mm): Via [GND] on F.Cu - B.Cu
+    @(68.3750 mm, 101.4000 mm): Pad 2 [GND] of C37 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(60.3000 mm, 50.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(70.6000 mm, 70.0250 mm): Pad 2 [GND] of C15 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(60.3000 mm, 50.3000 mm): Zone 'GND_BOT' [GND] on B.Cu, priority 0
+    @(60.3000 mm, 50.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(60.3000 mm, 50.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(60.3000 mm, 50.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(60.3000 mm, 50.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(90.8625 mm, 60.0000 mm): Pad 2 [GND] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(60.3000 mm, 50.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(60.3000 mm, 50.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(96.0625 mm, 96.5500 mm): Pad 3 [GND] of U9 on F.Cu
+    @(60.3000 mm, 50.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(60.3000 mm, 50.3000 mm): Zone 'GND_BOT' [GND] on B.Cu, priority 0
+    @(60.3000 mm, 50.3000 mm): Zone 'GND_BOT' [GND] on B.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(60.3000 mm, 50.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(96.0625 mm, 96.5500 mm): Pad 3 [GND] of U9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(60.3000 mm, 50.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(60.3000 mm, 50.3000 mm): Zone 'GND_BOT' [GND] on B.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(60.3000 mm, 50.3000 mm): Zone 'GND_BOT' [GND] on B.Cu, priority 0
+    @(60.3000 mm, 50.3000 mm): Zone 'GND_BOT' [GND] on B.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(103.8750 mm, 80.8000 mm): Pad 2 [GND] of C10 on F.Cu
+    @(104.7725 mm, 81.5121 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(60.3000 mm, 50.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(60.3000 mm, 50.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(60.3000 mm, 50.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(106.3000 mm, 55.4000 mm): Pad 2 [GND] of C3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(67.4269 mm, 94.9481 mm): Track [VM] on F.Cu, length 1.6590 mm
+    @(71.1375 mm, 92.0250 mm): Pad 11 [VM] of U10 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(71.1375 mm, 91.3750 mm): Pad 10 [/MOT_OUT2] of U10 on F.Cu
+    @(71.0000 mm, 86.0000 mm): Track [/MOT_OUT2] on B.Cu, length 1.8028 mm
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
